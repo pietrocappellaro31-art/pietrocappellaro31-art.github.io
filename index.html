@@ -1,0 +1,1498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two Tomorrows — One choice. Two lives.</title>
+<meta name="claude:search" content="Website for Two Tomorrows Films, a studio making short animated split-screen films where one choice plays out as two lives. Brands preview their logo inside a film, book placements or pay per view. People submit dilemmas for the crowd to vote on. Visitors browse a library of books on NVIDIA sold on Amazon, watch the films, vote 1 or 2, join a membership club, commission custom films and browse a shop. Dark cinematic design with navy and amber halves, large serif type and scroll-driven motion.">
+<meta name="description" content="Two Tomorrows Films makes short animated films where one choice splits into two lives, side by side. Watch the films, join the club, commission your own.">
+<meta property="og:title" content="Two Tomorrows — One choice. Two lives.">
+<meta property="og:description" content="Short animated films where one choice splits into two lives. Which one are you?">
+<meta property="og:image" content="og.jpg">
+<meta name="theme-color" content="#0A0E1A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='32' fill='%2317253A'/%3E%3Crect y='32' width='64' height='32' fill='%23D77B4A'/%3E%3Ctext x='32' y='27' font-family='Georgia' font-size='22' fill='%23F1E9DA' text-anchor='middle'%3E1%3C/text%3E%3Ctext x='32' y='58' font-family='Georgia' font-size='22' fill='%23F1E9DA' text-anchor='middle'%3E2%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0A0E1A;--bg2:#10172A;--navy:#17253A;--blue:#537A9A;--gold:#D8BC78;--cream:#F1E9DA;--amber:#F1BE75;--orange:#D77B4A;--terra:#B85847;--ink:#F1E9DA;--mute:rgba(241,233,218,.64);--line:rgba(241,233,218,.14);--serif:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Helvetica Neue',Inter,system-ui,sans-serif;--sans:-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Helvetica Neue',Inter,system-ui,sans-serif;--ease:cubic-bezier(.7,0,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px;-webkit-text-size-adjust:100%}html.lenis{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}.lenis.lenis-stopped{overflow:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::after{content:"";position:fixed;inset:-50%;z-index:90;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain 1s steps(4) infinite}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.04;letter-spacing:-.035em;margin:0}
+em{font-style:normal;color:var(--amber)}p{margin:0 0 1em}a{color:inherit}img,video,svg{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+.wrap{max-width:1320px;margin-inline:auto;padding-inline:clamp(18px,4vw,48px)}
+.idx{font:500 12px/1 var(--sans);letter-spacing:.08em;color:var(--gold);display:inline-flex;gap:.6em;align-items:center}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mute);max-width:56ch}
+.btn{--b:var(--cream);display:inline-flex;align-items:center;gap:.7em;min-height:52px;padding:0 26px;border-radius:99px;background:var(--b);color:#0A0E1A;font-weight:600;font-size:15px;text-decoration:none;position:relative;overflow:hidden;isolation:isolate;transition:color .4s}
+.btn::before{content:"";position:absolute;inset:0;background:var(--gold);transform:translateY(101%);border-radius:inherit;transition:transform .5s var(--ease);z-index:-1}.btn:hover::before{transform:none}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}.btn.ghost:hover{color:#0A0E1A}
+.btn .ar{transition:transform .4s var(--ease)}.btn:hover .ar{transform:translateX(4px)}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}.wi{display:inline-block;will-change:transform}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:rgba(241,233,218,.05);border:1px solid var(--line);border-radius:14px;padding:14px 16px;width:100%;min-height:52px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold)}select option{background:var(--bg2)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.pre{position:fixed;inset:0;z-index:200;pointer-events:none;animation:preout .6s 5s forwards}
+.pre-top,.pre-bot{position:absolute;left:0;right:0;height:50.5%}.pre-top{top:0;background:var(--navy)}.pre-bot{bottom:0;background:#2a1a14}
+.pre-c{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:18px}
+.pre-n{font:600 clamp(64px,12vw,150px)/1 var(--serif);font-variant-numeric:tabular-nums;color:var(--cream)}
+.pre-l{width:min(320px,60vw);height:1px;background:var(--line);position:relative;overflow:hidden}.pre-l i{position:absolute;inset:0;background:var(--gold);transform-origin:left;transform:scaleX(0)}
+.pre-t{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}
+@keyframes preout{to{opacity:0;visibility:hidden}}
+.pt{position:fixed;inset:0;z-index:150;pointer-events:none;visibility:hidden}
+.pt-top,.pt-bot{position:absolute;left:0;right:0;height:50.5%;transform:scaleY(0)}.pt-top{top:0;background:var(--navy);transform-origin:top}.pt-bot{bottom:0;background:#2a1a14;transform-origin:bottom}
+.pt-line{position:absolute;left:0;right:0;top:50%;height:1px;background:var(--gold);transform:scaleX(0)}
+.pt-w{position:absolute;left:0;right:0;top:50%;transform:translateY(-120%);text-align:center;overflow:hidden}.pt-w span{display:inline-block;font:600 clamp(40px,7vw,96px)/1.1 var(--serif);}
+.cur,.cur-dot{position:fixed;left:0;top:0;z-index:180;pointer-events:none;display:none}
+.fine .cur,.fine .cur-dot{display:block}
+.cur{width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;border:1px solid rgba(216,188,120,.7);display:grid;place-items:center;transition:width .35s var(--ease),height .35s var(--ease),margin .35s var(--ease),background .35s,border-color .35s}
+.cur-t{font:500 11px/1 var(--sans);letter-spacing:.06em;color:var(--gold);transition:color .3s}
+.cur.two{border-color:rgba(215,123,74,.8)}.cur.two .cur-t{color:var(--orange)}
+.cur.big{width:78px;height:78px;margin:-39px 0 0 -39px;background:var(--cream);border-color:var(--cream)}.cur.big .cur-t{color:#0A0E1A;font-size:12px}
+.cur-dot{width:5px;height:5px;margin:-2.5px 0 0 -2.5px;border-radius:50%;background:var(--cream)}
+.fine body,.fine a,.fine button{cursor:none}.fine input,.fine textarea,.fine select{cursor:text}
+.bgfx{position:fixed;inset:0;z-index:-1;background:var(--bg)}
+</style>
+<div class="bgfx" aria-hidden="true"></div>
+<div class="pre" aria-hidden="true"><div class="pre-top"></div><div class="pre-bot"></div><div class="pre-c"><span class="pre-n">00</span><span class="pre-l"><i></i></span><span class="pre-t">Two Tomorrows Films</span></div></div>
+<div class="pt" aria-hidden="true"><div class="pt-top"></div><div class="pt-bot"></div><div class="pt-line"></div><div class="pt-w"><span>Films</span></div></div>
+<div class="cur" aria-hidden="true"><span class="cur-t">1</span></div><div class="cur-dot" aria-hidden="true"></div>
+
+<style>
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;transition:transform .5s var(--ease),background .4s}
+.nav.hide{transform:translateY(-100%)}.nav.solid{background:rgba(10,14,26,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font:600 19px/1 var(--serif);letter-spacing:-.01em}
+.logo svg{width:30px;height:30px;flex:none}
+.links{display:flex;gap:30px;font-size:14px}.links a{text-decoration:none;color:var(--mute);position:relative;padding:8px 0;transition:color .3s}
+.links a sup{font-size:9px;color:var(--gold);margin-left:3px}
+.links a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease)}
+.links a:hover,.links a.on{color:var(--ink)}.links a:hover::after,.links a.on::after{transform:scaleX(1);transform-origin:left}
+.nav-r{display:flex;gap:10px;align-items:center}.nav-r .btn{min-height:44px;padding:0 20px;font-size:14px}
+.burger{display:none;width:44px;height:44px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--line);place-items:center}
+.burger i{display:block;width:16px;height:1px;background:var(--ink);box-shadow:0 5px 0 var(--ink);transform:translateY(-2.5px)}
+.menu{position:fixed;inset:0;z-index:99;display:grid;grid-template-rows:1fr 1fr;visibility:hidden}
+.menu .mt{background:var(--navy);transform:translateY(-100%);transition:transform .7s var(--ease)}.menu .mb{background:#2a1a14;transform:translateY(100%);transition:transform .7s var(--ease)}
+.menu nav{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:4px;padding:90px clamp(18px,5vw,48px) 40px}
+.menu nav a{font:600 clamp(40px,11vw,72px)/1.1 var(--serif);text-decoration:none;opacity:0;transform:translateY(30px);transition:opacity .5s,transform .6s var(--ease)}
+.menu nav a sup{font:500 12px var(--sans);color:var(--gold);vertical-align:top;margin-left:6px}
+.menu.open{visibility:visible}.menu.open .mt,.menu.open .mb{transform:none}.menu.open nav a{opacity:1;transform:none;transition-delay:calc(.25s + var(--i)*.06s)}
+.drop{font-size:12.5px;color:var(--mute);display:flex;align-items:center;gap:8px;white-space:nowrap;font-variant-numeric:tabular-nums}.drop i{width:7px;height:7px;border-radius:50%;background:#e2554a;box-shadow:0 0 0 0 rgba(226,85,74,.6);animation:pulse 2s infinite}.drop b{color:var(--ink);font-weight:600}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(226,85,74,0)}100%{box-shadow:0 0 0 0 rgba(226,85,74,0)}}
+.prog{position:fixed;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold),var(--orange));transform-origin:left;transform:scaleX(0);z-index:101;pointer-events:none}
+@media(max-width:1280px){.drop{display:none}}@media(max-width:1100px){.links,.nav-r .btn{display:none}.burger{display:grid}}
+</style>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#home" aria-label="Two Tomorrows home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16h11c4 0 5-9 11-9h6" fill="none" stroke="#D8BC78" stroke-width="1.6"/><path d="M13 16c4 0 5 9 11 9h6" fill="none" stroke="#D77B4A" stroke-width="1.6"/><circle cx="13" cy="16" r="2.4" fill="#F1E9DA"/></svg>
+      Two Tomorrows
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#books" data-r="books">Books<sup>3</sup></a>
+      <a href="#films" data-r="films">Films<sup>24</sup></a>
+      <a href="#club" data-r="club">The Club</a>
+      <a href="#partners" data-r="partners">Partners</a>
+      <a href="#studio" data-r="studio">Studio</a>
+      <a href="#shop" data-r="shop">Shop</a>
+      <a href="#ask" data-r="ask">Ask the crowd</a>
+    </nav>
+    <div class="nav-r">
+      <span class="drop" title="Next Split Life on Instagram (New York time)"><i></i>Next life in <b class="dropT">--:--:--</b></span>
+      <a class="btn" data-ig href="https://www.instagram.com/twotommrowsfilms/" target="_blank" rel="noopener" data-mag>Follow on Instagram</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i></button>
+    </div>
+  </div>
+</header>
+<div class="menu" id="menu" aria-hidden="true"><div class="mt"></div><div class="mb"></div>
+  <nav aria-label="Mobile">
+    <a href="#home" style="--i:0">Home</a><a href="#books" style="--i:1">Books<sup>3</sup></a><a href="#films" style="--i:1">Films<sup>24</sup></a><a href="#club" style="--i:2">The Club</a><a href="#partners" style="--i:3">Partners</a><a href="#studio" style="--i:3">Studio</a><a href="#shop" style="--i:4">Shop</a><a href="#ask" style="--i:5">Ask the crowd</a><a href="#about" style="--i:5">About</a>
+    <a data-ig href="https://www.instagram.com/twotommrowsfilms/" target="_blank" rel="noopener" style="--i:6;font-size:22px;margin-top:24px;color:var(--gold)">@twotommrowsfilms ↗</a>
+  </nav>
+</div>
+
+<main id="main">
+<!-- ============================ HOME ============================ -->
+<div data-page="home">
+<style>
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;display:grid}
+.hero-bg{position:absolute;inset:0}.hero-bg::before,.hero-bg::after{content:"";position:absolute;left:0;right:0;height:50%}
+.hero-bg::before{top:0;background:radial-gradient(120% 90% at 50% 100%,rgba(83,122,154,.30),transparent 70%),linear-gradient(#0A0E1A,#121d33)}
+.hero-bg::after{bottom:0;background:radial-gradient(120% 90% at 50% 0%,rgba(215,123,74,.26),transparent 70%),linear-gradient(#2a1a14,#0A0E1A)}
+.horizon{position:absolute;left:0;right:0;top:50%;height:1px;background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold) 80%,transparent);opacity:.8}
+.hz-lbl{position:absolute;left:clamp(18px,4vw,48px);font:500 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.hz-lbl.a{top:calc(50% - 26px);color:var(--blue)}.hz-lbl.b{top:calc(50% + 16px);color:var(--orange)}
+.hz-lbl.r{left:auto;right:clamp(18px,4vw,48px)}
+.h-title{position:absolute;inset:0;z-index:3;pointer-events:none;text-shadow:0 6px 40px rgba(0,0,0,.35);font-size:clamp(58px,13vw,224px);line-height:.92;font-weight:700;letter-spacing:-.055em}
+.ln{position:absolute;white-space:nowrap}.ln1{left:clamp(14px,3.5vw,44px);bottom:calc(50% + .1em)}.ln2{right:clamp(14px,3.5vw,44px);top:calc(50% + .06em)}
+.ln2 em{color:var(--amber)}
+.phone{position:absolute;left:50%;top:50%;width:min(31vh,250px);aspect-ratio:9/16;translate:-50% -50%;z-index:2}
+.phone-in{position:absolute;inset:0;border-radius:26px;overflow:hidden;box-shadow:0 40px 120px rgba(0,0,0,.6),0 0 0 1px rgba(241,233,218,.18);background:#000}
+.phone video{width:100%;height:100%;object-fit:cover}
+.hero-meta{position:absolute;left:0;right:0;bottom:0;padding:0 clamp(18px,4vw,48px) clamp(22px,4vh,40px);display:flex;justify-content:space-between;align-items:flex-end;gap:24px;z-index:3}
+.hero-meta p{max-width:36ch;color:var(--mute);margin:0;font-size:15px}
+.hero-cta{display:flex;gap:10px;flex-wrap:wrap}
+.scrollcue{position:absolute;left:50%;bottom:clamp(22px,4vh,40px);translate:-50% 0;font:500 11px/1 var(--sans);letter-spacing:.2em;color:var(--mute);z-index:3}
+.hero-cap{position:absolute;left:50%;top:calc(50% + min(28vh,230px));translate:-50% 0;text-align:center;font:600 clamp(18px,2vw,26px)/1.3 var(--serif);opacity:0;z-index:3;width:90%}
+@media(max-width:800px){.hero-meta{flex-direction:column;align-items:flex-start;gap:16px}.hero-meta .btn{min-height:46px;padding:0 18px;font-size:14px}.scrollcue{display:none}.h-title{font-size:clamp(40px,12.2vw,90px)}.phone{top:42%;width:min(23vh,170px)}.horizon{top:42%}.hero-bg::before{height:42%}.hero-bg::after{height:58%}.ln1{bottom:auto;top:calc(42% - min(20.45vh,151px) - 1em)}.ln2{top:calc(42% + min(20.45vh,151px) + .12em)}.hz-lbl{display:none}.hero-meta p{font-size:14px}.hero-cap{top:calc(42% + min(28vh,200px))}}
+</style>
+<section class="hero" aria-label="Introduction">
+  <div class="hero-bg"></div>
+  <div class="horizon"></div>
+  <span class="hz-lbl a" data-hi>Tomorrow 1</span><span class="hz-lbl b" data-hi>Tomorrow 2</span>
+  <span class="hz-lbl a r" data-hi>Same moment</span><span class="hz-lbl b r" data-hi>Different choice</span>
+  <h1 class="h-title"><span class="ln ln1">One choice.</span><span class="ln ln2"><em>Two</em> lives.</span></h1>
+  <div class="phone" data-cur="Play" data-film="sl017" role="button" tabindex="0" aria-label="Play Split Life 17"><div class="phone-in"><video src="media/sl017.mp4" poster="media/sl017.jpg" autoplay muted loop playsinline preload="auto"></video></div></div>
+  <p class="hero-cap">Same moment. Two lives. Thirty seconds.</p>
+  <div class="hero-meta">
+    <p data-hi>Short animated films where one ordinary moment splits in two. One life above, one below. You decide which one is yours.</p>
+    <div class="hero-cta" data-hi><a class="btn" href="#films" data-mag>Watch the films <span class="ar">→</span></a><button class="btn ghost" data-news data-mag>Get the Sunday letter</button></div>
+  </div>
+  <span class="scrollcue" data-hi>[ scroll ]</span>
+</section>
+
+
+<style>
+.bk{perspective:1600px;display:block}
+.bk-in{display:block;position:relative;aspect-ratio:2/3;transform-style:preserve-3d;transform:rotateY(-26deg) rotateX(4deg);transition:transform 1.1s var(--ease);--t:28px}
+.bk:hover .bk-in,.bk:focus-visible .bk-in{transform:rotateY(-10deg) rotateX(2deg) translateY(-10px)}
+.bk-f,.bk-b{position:absolute;inset:0;border-radius:3px 8px 8px 3px;overflow:hidden}
+.bk-f{transform:translateZ(calc(var(--t)/2));box-shadow:inset 4px 0 10px rgba(0,0,0,.35)}
+.bk-b{transform:translateZ(calc(var(--t)/-2)) rotateY(180deg);background:#0b0f1a;box-shadow:30px 40px 60px rgba(0,0,0,.6)}
+.bk-s{position:absolute;top:0;bottom:0;left:0;width:var(--t);overflow:hidden;transform:translateX(-50%) rotateY(-90deg);background:var(--sp,#111a2c);display:grid;place-items:center}
+.bk-s span{writing-mode:vertical-rl;transform:rotate(180deg);font:600 9px/1 var(--sans);letter-spacing:.18em;color:rgba(241,233,218,.75);white-space:nowrap}
+.bk-p{position:absolute;top:4px;bottom:4px;right:0;width:calc(var(--t) - 4px);transform:translateX(50%) rotateY(90deg);background:repeating-linear-gradient(90deg,#efe7d6 0 1px,#d8cfbd 1px 2px)}
+.bk-f img{width:100%;height:100%;object-fit:cover}
+.cv{position:absolute;inset:0;padding:11% 10%;display:flex;flex-direction:column;justify-content:space-between;background:var(--cg)}
+.cv::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,rgba(255,255,255,.16),transparent 30%,transparent 70%,rgba(0,0,0,.25))}
+.cv small{font:600 9px/1.3 var(--sans);letter-spacing:.22em;color:var(--ca)}
+.cv b{display:block;font:700 clamp(18px,2.1vw,30px)/1.02 var(--sans);letter-spacing:-.035em;color:var(--cream)}
+.cv i{font-style:normal;display:block;margin-top:.6em;font:500 clamp(9px,.85vw,12px)/1.35 var(--sans);color:rgba(241,233,218,.72)}
+.cv>span{display:block}.cv svg{width:100%;height:auto;opacity:.9}
+.cv .rule{display:block;height:1px;background:var(--ca);opacity:.7}
+.bks{padding:clamp(70px,11vh,120px) 0 clamp(40px,7vh,80px);border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.bks::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 60% at 75% 50%,rgba(216,188,120,.10),transparent 70%);z-index:-1}
+.bks-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(30px,5vw,80px);align-items:center}
+.bks h2{font-size:clamp(40px,5.6vw,88px)}
+.bks-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,48px);align-items:end}
+.bks-row .it{display:grid;gap:16px;text-decoration:none}
+.bks-row .it .bk{width:82%;margin-inline:auto}
+.bks-row h3{font-size:clamp(16px,1.3vw,19px);letter-spacing:-.02em;text-align:center}
+.bks-row .it span{font-size:13px;color:var(--gold);text-align:center}
+.bk-note{font-size:12.5px;color:var(--mute);margin-top:22px}
+@media(max-width:900px){.bks-g{grid-template-columns:1fr}.bks-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.bks-row h3{font-size:14px}}
+</style>
+<section class="bks" id="homeBooks">
+  <div class="wrap bks-g">
+    <div>
+      <span class="idx">[ New ] &nbsp;The Library</span>
+      <h2 data-split style="margin-top:18px">Three books on <em>NVIDIA</em>.</h2>
+      <p class="lead" style="margin-top:22px">Our book series on the company behind the chips that run the AI age. Available on Amazon.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:28px"><a class="btn" href="#books" data-mag>Explore the library <span class="ar">→</span></a></div>
+      <p class="bk-note" data-booknote hidden></p>
+    </div>
+    <div class="bks-row" id="homeBookRow"></div>
+  </div>
+</section>
+<style>
+.mani{padding:clamp(110px,18vh,200px) 0 clamp(80px,12vh,140px)}
+.mani .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:40px}
+.mani p.big{font:600 clamp(28px,4.2vw,62px)/1.12 var(--serif);letter-spacing:-.02em;margin:0}
+.mani p.big em{color:var(--amber)}.mani p.big .gold{color:var(--gold)}
+@media(max-width:800px){.mani .wrap{grid-template-columns:1fr}}
+</style>
+<section class="mani">
+  <div class="wrap">
+    <span class="idx">[ 01 ] &nbsp;Manifesto</span>
+    <p class="big" data-scrub>Every life is built from small moments nobody films. A first paycheck. A text at 9 PM. A walk you almost skipped. We film them <em>twice</em>, and let the years do the talking. No lectures, just consequences. Both lives keep their gifts and their costs. The only question left is yours: <span class="gold">which one are you?</span></p>
+  </div>
+</section>
+
+<style>
+.mq{border-block:1px solid var(--line);overflow:hidden;padding:22px 0;white-space:nowrap}
+.mq-in{display:inline-flex;gap:0;will-change:transform}.mq-in span{font:600 clamp(30px,4.5vw,64px)/1 var(--serif);padding-right:.6em}
+.mq-in span:nth-child(4n+2){color:var(--amber)}.mq-in span:nth-child(4n){color:var(--gold)}
+</style>
+<div class="mq" aria-hidden="true"><div class="mq-in"><span>One choice</span><span>two lives</span><span>·</span><span>which one are you?</span><span>·</span><span>One choice</span><span>two lives</span><span>·</span><span>which one are you?</span><span>·</span></div></div>
+
+<style>
+.dil{padding:clamp(100px,16vh,180px) 0}
+.dil-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:48px}
+.dil-head h2{font-size:clamp(40px,6vw,92px)}
+.dil-card{position:relative;border-radius:28px;overflow:hidden;box-shadow:0 0 0 1px var(--line);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.dil-q{padding:clamp(28px,4vw,56px);display:flex;flex-direction:column;justify-content:space-between;gap:30px;background:rgba(241,233,218,.03)}
+.dil-q h3{font-size:clamp(28px,3.4vw,50px)}
+.dil-step{display:flex;gap:8px}.dil-step i{width:28px;height:3px;border-radius:2px;background:var(--line)}.dil-step i.on{background:var(--gold)}
+.dil-opts{display:grid;grid-template-rows:1fr 1fr}
+.opt{position:relative;text-align:left;padding:clamp(24px,3vw,44px);display:flex;flex-direction:column;justify-content:center;gap:10px;overflow:hidden;transition:flex .6s var(--ease)}
+.opt.o1{background:linear-gradient(135deg,#1b2b45,#17253A)}.opt.o2{background:linear-gradient(135deg,#7a3d27,#B85847)}
+.opt b{font:600 clamp(54px,6vw,92px)/.9 var(--serif);opacity:.9}.opt span{font:600 clamp(20px,2vw,28px)/1.2 var(--serif)}
+.opt small{font-size:13px;color:rgba(241,233,218,.7)}
+.opt::after{content:"";position:absolute;inset:0;background:rgba(241,233,218,.06);opacity:0;transition:opacity .4s}.opt:hover::after{opacity:1}
+.opt.dim{opacity:.35}.opt.pick{box-shadow:inset 0 0 0 2px var(--gold)}
+.dil-res{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.dil-res p{margin:0 14px 0 0;color:var(--mute);flex-basis:100%}
+@media(max-width:800px){.dil-card{grid-template-columns:1fr}}
+</style>
+<section class="dil">
+  <div class="wrap">
+    <div class="dil-head"><div><span class="idx">[ 02 ] &nbsp;Your turn</span><h2 data-split style="margin-top:18px">What would <em>you</em> do?</h2></div><div><p class="lead" style="max-width:40ch">Pick a side before you watch. Then see where both roads actually go.</p><a href="#ask" style="display:inline-block;margin-top:12px;color:var(--gold);font-weight:600;text-decoration:none">Facing your own choice? Let the crowd decide →</a></div></div>
+    <div class="dil-card" id="dilemma">
+      <div class="dil-q">
+        <div class="dil-step" id="dilStep"></div>
+        <h3 id="dilQ"></h3>
+        <div class="dil-res" id="dilRes"><p>Choose 1 or 2. Your answer stays on this device.</p></div>
+      </div>
+      <div class="dil-opts">
+        <button class="opt o1" data-opt="1" data-cur="1"><b>1</b><span id="dilA"></span><small>Tomorrow 1</small></button>
+        <button class="opt o2" data-opt="2" data-cur="2"><b>2</b><span id="dilB"></span><small>Tomorrow 2</small></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.hz{position:relative;padding:clamp(60px,10vh,100px) 0;overflow:hidden}
+.hz-top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.hz-top h2{font-size:clamp(40px,6vw,92px)}
+.hz-ct{font:600 clamp(22px,2vw,30px)/1 var(--serif);font-variant-numeric:tabular-nums;color:var(--mute)}.hz-ct b{color:var(--ink)}
+.hz-track{display:flex;gap:clamp(14px,1.6vw,24px);padding-inline:clamp(18px,4vw,48px);will-change:transform}
+.hz-track .fc{flex:0 0 clamp(220px,22vw,320px)}
+.hz-end{flex:0 0 clamp(240px,24vw,340px);display:flex;flex-direction:column;justify-content:center;gap:20px;padding:20px}
+.hz-end h3{font-size:clamp(30px,3vw,44px)}
+@media(max-width:800px){.hz-track{overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:none}.hz-track>*{scroll-snap-align:start}.hz-track .fc{flex-basis:62vw}}
+/* film card */
+.fc{position:relative;text-decoration:none;display:block}
+.fc-m{position:relative;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#000;box-shadow:0 0 0 1px var(--line);transform:translateZ(0)}
+.fc-m img,.fc-m video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),opacity .5s}
+.fc-m video{opacity:0}.fc.playing .fc-m video{opacity:1}.fc:hover .fc-m img,.fc:hover .fc-m video{transform:scale(1.04)}
+.fc-n{position:absolute;left:14px;top:14px;font:500 11px/1 var(--sans);letter-spacing:.1em;background:rgba(10,14,26,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);padding:7px 10px;border-radius:99px}
+.fc-p{position:absolute;right:14px;top:14px;font:500 11px/1 var(--sans);background:var(--gold);color:#0A0E1A;padding:7px 10px;border-radius:99px}
+.fc h3{font:600 clamp(17px,1.4vw,21px)/1.25 var(--serif);margin:16px 0 8px;letter-spacing:-.01em}
+.fc-l{display:flex;flex-direction:column;gap:3px;font-size:13px;color:var(--mute)}.fc-l span::before{display:inline-block;width:18px;font-weight:600}
+.fc-l span:first-child::before{content:"1";color:var(--blue)}.fc-l span:last-child::before{content:"2";color:var(--orange)}
+.fc-v{position:absolute;right:12px;bottom:12px;font:600 11px/1 var(--sans);padding:6px 9px;border-radius:99px;background:var(--cream);color:#0A0E1A}
+</style>
+<section class="hz" id="hzSec">
+  <div class="wrap hz-top"><div><span class="idx">[ 03 ] &nbsp;Latest lives</span><h2 data-split style="margin-top:18px">Thirty seconds. <em>Two</em> futures.</h2></div><div class="hz-ct"><b id="hzN">01</b> / <span id="hzT">08</span></div></div>
+  <div class="hz-track" id="hzTrack"></div>
+</section>
+
+<style>
+.stats{padding:clamp(80px,12vh,140px) 0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.st{padding:34px 24px 0 0;border-right:1px solid var(--line);padding-left:24px}.st:first-child{padding-left:0}.st:last-child{border-right:0}
+.st b{display:block;font:600 clamp(56px,7vw,112px)/1 var(--serif);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.st:nth-child(2) b{color:var(--amber)}.st span{color:var(--mute);font-size:14px;display:block;margin-top:12px;max-width:22ch}
+@media(max-width:800px){.stats .wrap{grid-template-columns:1fr 1fr}.st{padding:28px 14px 28px 0;border-right:0;padding-left:0;border-bottom:1px solid var(--line)}}
+</style>
+<section class="stats">
+  <div class="wrap">
+    <div class="st"><b data-count="24" id="stFilms">0</b><span>original films so far, every one written and animated in-house</span></div>
+    <div class="st"><b data-count="5">0</b><span>new lives a day on Instagram, from 14 December</span></div>
+    <div class="st"><b data-count="2">0</b><span>endings in every film, and neither is the wrong one</span></div>
+    <div class="st"><b>0</b><span>lectures. Only consequences.</span></div>
+  </div>
+</section>
+
+<style>
+.bt{padding:clamp(60px,10vh,120px) 0}
+.bt-card{border-radius:30px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);box-shadow:0 0 0 1px var(--line);background:linear-gradient(120deg,#0f1729,#1a1210)}
+.bt-txt{padding:clamp(30px,5vw,70px);display:flex;flex-direction:column;justify-content:center;gap:22px}
+.bt-txt h2{font-size:clamp(38px,5vw,80px)}
+.bt-vis{position:relative;display:grid;grid-template-rows:1fr 1fr;min-height:420px}
+.bt-vis .t{background:linear-gradient(160deg,#2b3f5c,#1b2a42)}.bt-vis .b{background:linear-gradient(160deg,#b7684a,#7a3d27)}
+.bt-chip{position:absolute;left:50%;top:50%;translate:-50% -50%;display:flex;align-items:center;gap:12px;padding:16px 22px;border-radius:18px;background:var(--cream);color:#0A0E1A;box-shadow:0 30px 80px rgba(0,0,0,.45);white-space:nowrap}
+.bt-chip small{font:600 10px/1 var(--sans);letter-spacing:.16em;color:#6b6457}
+.bt-chip b{font:700 clamp(20px,2.4vw,30px)/1 var(--sans);letter-spacing:-.03em}
+.bt-chip i{width:30px;height:30px;border-radius:9px;background:#2E7DF6;transition:background .5s}
+.bt-tag{position:absolute;left:18px;font:600 11px/1 var(--sans);letter-spacing:.14em;padding:8px 10px;border-radius:6px;background:rgba(0,0,0,.4)}
+@media(max-width:900px){.bt-card{grid-template-columns:1fr}.bt-vis{min-height:300px}}
+</style>
+<section class="bt">
+  <div class="wrap">
+    <div class="bt-card" data-rv>
+      <div class="bt-txt"><span class="idx">[ Partners ] &nbsp;For brands</span><h2>Your brand, <em>inside</em> the story.</h2><p class="lead">Not a pre-roll people skip. Your product lives in one of the two lives, or presents every film for a week. Type your brand name and see it in a Split Life right now.</p><div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="#partners" data-mag>Try the live preview <span class="ar">→</span></a></div></div>
+      <div class="bt-vis" aria-hidden="true"><div class="t"></div><div class="b"></div><span class="bt-tag" style="top:18px">TOMORROW 1</span><span class="bt-tag" style="bottom:18px;background:rgba(0,0,0,.3)">TOMORROW 2</span>
+        <div class="bt-chip"><i id="btI"></i><span><small>PRESENTED BY</small><br><b id="btB">Your brand</b></span></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.paths{padding:clamp(60px,10vh,120px) 0}
+.paths-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.6vw,24px);margin-top:48px}
+.path{position:relative;border-radius:26px;overflow:hidden;min-height:520px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;isolation:isolate;box-shadow:0 0 0 1px var(--line)}
+.path::before{content:"";position:absolute;inset:0;z-index:-1;transition:transform 1.2s var(--ease)}.path:hover::before{transform:scale(1.06)}
+.path.p1::before{background:radial-gradient(90% 70% at 80% 10%,rgba(216,188,120,.35),transparent 60%),linear-gradient(160deg,#17253A,#0c1424)}
+.path.p2::before{background:radial-gradient(90% 70% at 20% 10%,rgba(241,190,117,.4),transparent 60%),linear-gradient(160deg,#B85847,#4a2318)}
+.path.p3::before{background:radial-gradient(90% 70% at 50% 0%,rgba(83,122,154,.45),transparent 60%),linear-gradient(160deg,#1f2a3a,#2a1a14)}
+.path h3{font-size:clamp(34px,3.4vw,52px)}.path p{color:rgba(241,233,218,.78);max-width:30ch}
+.path .go{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:15px;border-top:1px solid rgba(241,233,218,.25);padding-top:18px}
+.path .go i{width:44px;height:44px;border-radius:50%;background:var(--cream);color:#0A0E1A;display:grid;place-items:center;font-style:normal;transition:transform .5s var(--ease)}.path:hover .go i{transform:rotate(-45deg)}
+.path .tag{font:500 12px/1 var(--sans);letter-spacing:.06em;color:var(--gold)}
+@media(max-width:900px){.paths-grid{grid-template-columns:1fr}.path{min-height:380px}}
+</style>
+<section class="paths">
+  <div class="wrap">
+    <span class="idx">[ 04 ] &nbsp;Go further</span>
+    <h2 data-split style="font-size:clamp(40px,6vw,92px);margin-top:18px;max-width:14ch">Three ways into the <em>other</em> life.</h2>
+    <div class="paths-grid">
+      <a class="path p1" href="#club" data-cur="Join" data-rv><span class="tag">The Other Life Club</span><div><h3>Shape the next films.</h3><p style="margin-top:16px">Early access, votes on upcoming dilemmas, your name in the credits. From $4 a month.</p></div><span class="go">Become a member <i>→</i></span></a>
+      <a class="path p2" href="#studio" data-cur="Brief" data-rv><span class="tag">Studio</span><div><h3>Your story, split in two.</h3><p style="margin-top:16px">Branded films for companies, personal films as gifts, licences for classrooms. From $149.</p></div><span class="go">Commission a film <i>→</i></span></a>
+      <a class="path p3" href="#shop" data-cur="Shop" data-rv><span class="tag">Shop</span><div><h3>Keep a choice close.</h3><p style="margin-top:16px">The decision journal, split-screen wallpapers, prints and the "1 or 2" tee.</p></div><span class="go">Visit the shop <i>→</i></span></a>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ============================ BOOKS ============================ -->
+<div data-page="books" hidden>
+<style>
+.shelf{display:grid;gap:0}
+.bp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(30px,6vw,100px);align-items:center;padding:clamp(60px,10vh,110px) 0;border-top:1px solid var(--line)}
+.bp:nth-child(even) .bp-art{order:2}
+.bp-art{display:grid;place-items:center;position:relative}
+.bp-art::before{content:"";position:absolute;width:80%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--glow,rgba(216,188,120,.18)),transparent 65%);filter:blur(10px)}
+.bp-art .bk{width:min(340px,70%)}
+.bp-art .bk-in{transform:rotateY(-30deg) rotateX(5deg)}
+.bp h2{font-size:clamp(36px,4.6vw,72px);margin:18px 0 10px}
+.bp .sub{font:500 clamp(18px,1.6vw,22px)/1.35 var(--sans);color:var(--ink);opacity:.85;margin-bottom:20px;letter-spacing:-.01em}
+.bp .meta{display:flex;gap:18px;flex-wrap:wrap;color:var(--mute);font-size:13px;margin:22px 0 28px}.bp .meta span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:8px;vertical-align:middle}
+.bp-btns{display:flex;gap:10px;flex-wrap:wrap}
+.soon{margin:20px 0 60px;border-radius:28px;overflow:hidden;display:grid;grid-template-rows:auto auto;box-shadow:0 0 0 1px var(--line)}
+.soon>div{padding:clamp(28px,4vw,56px)}
+.soon .t{background:linear-gradient(120deg,#17253A,#1f3352)}.soon .b{background:linear-gradient(120deg,#7a3d27,#B85847);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.soon h2{font-size:clamp(32px,4vw,60px)}
+.disc{color:var(--mute);font-size:12.5px;padding:0 0 30px;max-width:80ch}
+@media(max-width:900px){.bp{grid-template-columns:1fr}.bp:nth-child(even) .bp-art{order:0}.bp-art .bk{width:min(260px,62%)}}
+</style>
+<section class="ph"><div class="wrap">
+  <span class="idx">[ The Library ] &nbsp;3 books</span>
+  <h1 data-split style="margin-top:20px">Three books. <em>One</em> company.</h1>
+  <div class="ph-row"><p class="lead">Our series on NVIDIA: the people, the bets and the turning points behind the chips that power the AI age. Every book is available on Amazon.</p><button class="btn ghost" data-goto="shelf" data-mag>See the books <span class="ar">↓</span></button></div>
+  <p class="bk-note" data-booknote hidden></p>
+</div></section>
+<div class="wrap">
+  <div class="shelf" id="shelf"></div>
+  <div class="soon" data-rv>
+    <div class="t"><span class="idx">[ Coming to Instagram ]</span><h2 style="margin-top:16px">The choices behind NVIDIA, <em>split</em> in two.</h2><p class="lead" style="margin-top:18px;color:rgba(241,233,218,.8)">From 14 December: ten Split Life films on NVIDIA’s history, the scandal around it and the future of AI, each one linked to the book that tells the whole story.</p></div>
+    <div class="b"><p style="margin:0;font:600 clamp(18px,1.8vw,24px)/1.3 var(--sans);max-width:30ch">Follow so you see the first one the day it lands.</p><a class="btn" data-ig href="https://www.instagram.com/twotommrowsfilms/" target="_blank" rel="noopener" data-mag>Follow @twotommrowsfilms ↗</a></div>
+  </div>
+  <p class="disc" id="bookDisc">Two Tomorrows Films is not affiliated with, sponsored or endorsed by NVIDIA Corporation. NVIDIA is a trademark of NVIDIA Corporation, used here only to describe the books' subject. Nothing in these books or films is financial advice.</p>
+  <div class="faq" style="padding-top:20px"><h2 data-split>Questions</h2><div data-faq="books"></div></div>
+</div>
+</div>
+
+<!-- ============================ PARTNERS ============================ -->
+<div data-page="partners" hidden>
+<style>
+.lab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(30px,5vw,80px);align-items:center;padding:20px 0 100px}
+.ctl{display:grid;gap:26px}
+.ctl label{display:grid;gap:10px;font-size:13px;color:var(--mute)}
+.opts{display:flex;gap:8px;flex-wrap:wrap}.opts button{min-height:46px;padding:0 18px;border-radius:99px;box-shadow:inset 0 0 0 1px var(--line);font-size:14px;color:var(--mute);transition:all .3s}.opts button.on{background:var(--cream);color:#0A0E1A;box-shadow:none}
+.sw{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.sw button{width:36px;height:36px;border-radius:50%;box-shadow:0 0 0 2px transparent,inset 0 0 0 1px rgba(255,255,255,.2);transition:box-shadow .3s}.sw button.on{box-shadow:0 0 0 2px var(--cream)}
+.sw input[type=color]{width:44px;height:44px;padding:0;border-radius:50%;min-height:0;overflow:hidden;border:0;background:none;cursor:pointer}
+.mockw{position:relative;justify-self:center;width:min(380px,100%)}
+.mockw::before{content:"";position:absolute;inset:-12% -20%;background:radial-gradient(closest-side,rgba(216,188,120,.16),transparent);z-index:-1}
+#mock{width:100%;height:auto;border-radius:30px;box-shadow:0 0 0 1px rgba(241,233,218,.18),0 50px 120px rgba(0,0,0,.6);display:block}
+#mock .chr{animation:bob 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+#mock .h2 .chr{animation-delay:-1.4s}
+@keyframes bob{50%{transform:translateY(-2px)}}
+.mk-note{font-size:12.5px;color:var(--mute);text-align:center;margin-top:16px}
+.plans{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.4vw,20px);padding:40px 0 20px}
+.plans .price b{font-size:clamp(40px,3.6vw,54px)}
+@media(max-width:1100px){.plans{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.plans{grid-template-columns:1fr}}
+.est{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);padding:100px 0;border-top:1px solid var(--line);align-items:start}
+.wk{display:flex;gap:8px;flex-wrap:wrap}.wk button{min-height:64px;min-width:92px;padding:10px 14px;border-radius:16px;box-shadow:inset 0 0 0 1px var(--line);text-align:left;font-size:12px;color:var(--mute);line-height:1.3;transition:all .3s}.wk button b{display:block;font-size:16px;color:var(--ink);font-weight:600}.wk button.on{background:#17253A;box-shadow:inset 0 0 0 1px var(--gold)}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);margin-top:26px}
+.res div{padding:22px 14px 0 0}.res b{display:block;font:600 clamp(30px,3.4vw,52px)/1 var(--sans);letter-spacing:-.04em;font-variant-numeric:tabular-nums}.res span{font-size:13px;color:var(--mute)}
+.rng{display:grid;gap:8px;font-size:13px;color:var(--mute);margin-top:26px}.rng input{padding:0;min-height:0;height:4px;accent-color:var(--gold);background:none;border:0}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
+.rules div{padding:40px 30px 40px 0}.rules h3{font-size:26px;margin:12px 0 10px}.rules p{color:var(--mute);margin:0}
+@media(max-width:900px){.lab,.est{grid-template-columns:1fr}.rules{grid-template-columns:1fr}.rules div{padding:28px 0;border-bottom:1px solid var(--line)}}
+</style>
+<section class="ph"><div class="wrap">
+  <span class="idx">[ Partners ] &nbsp;Your brand in our films</span>
+  <h1 data-split style="margin-top:20px">Put your brand <em>inside</em> the story.</h1>
+  <div class="ph-row"><p class="lead">Five new Split Life films a day, each one watched to the last second to see how both lives end. Your product can live in one of those lives, or present every film for a week. Labelled honestly, written well, approved by you.</p><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" data-goto="lab" data-mag>Try it live <span class="ar">↓</span></button><button class="btn ghost" data-plbrief data-mag>Book a placement</button></div></div>
+</div></section>
+<div class="wrap">
+  <section class="lab" id="lab">
+    <div class="ctl">
+      <div><span class="idx">[ Live preview ]</span><h2 style="font-size:clamp(34px,4vw,60px);margin-top:14px">See it before you book.</h2></div>
+      <label>Brand name<input id="mkName" maxlength="18" value="Your brand" autocomplete="organization"></label>
+      <label>Brand colour<span class="sw" id="mkSw"></span></label>
+      <label>Placement<span class="opts" id="mkPlace"><button data-v="phone" class="on">On the phone</button><button data-v="poster">In the scene</button><button data-v="product">The product</button><button data-v="presented">Presented by</button></span></label>
+      <label>Which life<span class="opts" id="mkLife"><button data-v="1">Life 1</button><button data-v="2" class="on">Life 2</button><button data-v="both">Both lives</button></span></label>
+      <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" data-plbrief data-mag>Book this placement <span class="ar">→</span></button></div>
+    </div>
+    <div class="mockw">
+      <svg id="mock" viewBox="0 0 360 640" role="img" aria-label="Mock-up of a Split Life film with your brand placed in it">
+        <rect width="360" height="640" fill="#0A0E1A"/>
+        <text x="180" y="34" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Inter,Arial" font-weight="800" font-size="15" fill="#F1E9DA">SAME FIRST PAYCHECK.</text>
+        <text x="180" y="54" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Inter,Arial" font-weight="800" font-size="15" fill="#F1BE75">TWO VERY DIFFERENT LIVES.</text>
+        <g class="pl" data-p="presented"><rect x="252" y="8" width="100" height="18" rx="9" fill="rgba(241,233,218,.12)"/><text x="302" y="21" text-anchor="middle" font-family="-apple-system,Inter,Arial" font-size="8.5" font-weight="600" fill="#D8BC78" data-bn data-max="90">Your brand</text></g>
+        <g class="h1" transform="translate(0,70)">
+          <rect width="360" height="240" fill="#2b3f5c"/><rect y="186" width="360" height="54" fill="#22324a"/>
+          <rect x="22" y="26" width="104" height="112" rx="4" fill="#cfe2ee" opacity=".35"/><path d="M30 138v-34h14v-18h12v52M60 138v-46h16v46M82 138v-30h12v-14h14v44" fill="#ffffff" opacity=".25"/><rect x="22" y="80" width="104" height="3" fill="#22324a" opacity=".6"/>
+          <rect x="224" y="148" width="116" height="8" rx="2" fill="#4a3a2e"/><rect x="232" y="156" width="6" height="34" fill="#4a3a2e"/><rect x="326" y="156" width="6" height="34" fill="#4a3a2e"/>
+          <g class="chr"><rect x="154" y="150" width="12" height="44" rx="5" fill="#2a3346"/><rect x="170" y="150" width="12" height="44" rx="5" fill="#2a3346"/><rect x="146" y="92" width="44" height="64" rx="14" fill="#3f7f86"/><circle cx="168" cy="72" r="18" fill="#eab48e"/><path d="M150 70c0-14 9-22 19-22s18 8 18 18c-6-6-14-8-24-6-5 1-9 4-13 10z" fill="#3b2a20"/><circle cx="162" cy="74" r="2" fill="#1b1b1b"/><circle cx="175" cy="74" r="2" fill="#1b1b1b"/><path d="M163 82q5 4 10 0" stroke="#7a3b2b" stroke-width="1.6" fill="none" stroke-linecap="round"/></g>
+          <rect x="10" y="212" width="93" height="18" rx="4" fill="rgba(0,0,0,.45)"/><text x="18" y="225" font-family="-apple-system,Inter,Arial" font-weight="700" font-size="9" letter-spacing="1" fill="#F1E9DA">SPENT IT ALL</text>
+          <rect x="96" y="12" width="105" height="26" rx="10" fill="#fff"/><text x="148" y="29" text-anchor="middle" font-family="-apple-system,Inter,Arial" font-weight="700" font-size="11" fill="#141414">Treat myself!</text>
+          <g class="pl" data-p="poster" data-h="1"><rect x="232" y="34" width="100" height="70" rx="4" fill="#2E7DF6" data-bc/><rect x="232" y="34" width="100" height="70" rx="4" fill="none" stroke="#fff" stroke-opacity=".5"/><text x="282" y="74" text-anchor="middle" font-family="-apple-system,Inter,Arial" font-weight="800" font-size="15" fill="#fff" data-bn data-bt data-max="88">Your brand</text></g>
+          <g class="pl" data-p="phone" data-h="1"><rect x="186" y="108" width="17" height="30" rx="3.5" fill="#111"/><rect x="188" y="111" width="13" height="23" rx="2" fill="#2E7DF6" data-bc/>
+            <rect x="226" y="16" width="124" height="78" rx="12" fill="#fff"/><rect x="226" y="16" width="124" height="24" rx="12" fill="#2E7DF6" data-bc/><rect x="226" y="30" width="124" height="10" fill="#2E7DF6" data-bc/><text x="237" y="32" font-family="-apple-system,Inter,Arial" font-weight="800" font-size="11" fill="#fff" data-bn data-bt data-max="104">Your brand</text><text x="237" y="62" font-family="-apple-system,Inter,Arial" font-weight="700" font-size="12" fill="#141414">Order placed ✓</text><rect x="237" y="72" width="70" height="5" rx="2.5" fill="#e3e3e3"/></g>
+          <g class="pl" data-p="product" data-h="1"><path d="M262 106q0-14 14-14t14 14" fill="none" stroke="#2E7DF6" stroke-width="3" data-bcs/><rect x="250" y="104" width="52" height="44" rx="4" fill="#2E7DF6" data-bc/><text x="276" y="130" text-anchor="middle" font-family="-apple-system,Inter,Arial" font-weight="800" font-size="10" fill="#fff" data-bn data-bt data-max="46">Your brand</text></g>
+        </g>
+        <rect y="310" width="360" height="30" fill="#0A0E1A"/><rect x="152" y="314" width="56" height="22" rx="5" fill="#D8BC78"/><text x="180" y="329" text-anchor="middle" font-family="-apple-system,Inter,Arial" font-weight="800" font-size="11" fill="#0A0E1A">AGE 34</text>
+        <g class="h2" transform="translate(0,340)">
+          <rect width="360" height="240" fill="#b7684a"/><rect y="186" width="360" height="54" fill="#94513b"/>
+          <rect x="22" y="26" width="104" height="112" rx="4" fill="#cfe2ee" opacity=".35"/><path d="M30 138v-34h14v-18h12v52M60 138v-46h16v46M82 138v-30h12v-14h14v44" fill="#ffffff" opacity=".25"/><rect x="22" y="80" width="104" height="3" fill="#94513b" opacity=".6"/>
+          <rect x="224" y="148" width="116" height="8" rx="2" fill="#4a3a2e"/><rect x="232" y="156" width="6" height="34" fill="#4a3a2e"/><rect x="326" y="156" width="6" height="34" fill="#4a3a2e"/>
+          <g class="chr"><rect x="154" y="150" width="12" height="44" rx="5" fill="#2a3346"/><rect x="170" y="150" width="12" height="44" rx="5" fill="#2a3346"/><rect x="146" y="92" width="44" height="64" rx="14" fill="#3f7f86"/><circle cx="168" cy="72" r="18" fill="#eab48e"/><path d="M150 70c0-14 9-22 19-22s18 8 18 18c-6-6-14-8-24-6-5 1-9 4-13 10z" fill="#3b2a20"/><circle cx="162" cy="74" r="2" fill="#1b1b1b"/><circle cx="175" cy="74" r="2" fill="#1b1b1b"/><path d="M163 82q5 4 10 0" stroke="#7a3b2b" stroke-width="1.6" fill="none" stroke-linecap="round"/></g>
+          <rect x="10" y="212" width="80" height="18" rx="4" fill="rgba(0,0,0,.45)"/><text x="18" y="225" font-family="-apple-system,Inter,Arial" font-weight="700" font-size="9" letter-spacing="1" fill="#F1E9DA">SAVED HALF</text>
+          <rect x="96" y="12" width="84" height="26" rx="10" fill="#fff"/><text x="138" y="29" text-anchor="middle" font-family="-apple-system,Inter,Arial" font-weight="700" font-size="11" fill="#141414">Saving it.</text>
+          <g class="pl" data-p="poster" data-h="2"><rect x="232" y="34" width="100" height="70" rx="4" fill="#2E7DF6" data-bc/><rect x="232" y="34" width="100" height="70" rx="4" fill="none" stroke="#fff" stroke-opacity=".5"/><text x="282" y="74" text-anchor="middle" font-family="-apple-system,Inter,Arial" font-weight="800" font-size="15" fill="#fff" data-bn data-bt data-max="88">Your brand</text></g>
+          <g class="pl" data-p="phone" data-h="2"><rect x="186" y="108" width="17" height="30" rx="3.5" fill="#111"/><rect x="188" y="111" width="13" height="23" rx="2" fill="#2E7DF6" data-bc/>
+            <rect x="226" y="16" width="124" height="78" rx="12" fill="#fff"/><rect x="226" y="16" width="124" height="24" rx="12" fill="#2E7DF6" data-bc/><rect x="226" y="30" width="124" height="10" fill="#2E7DF6" data-bc/><text x="237" y="32" font-family="-apple-system,Inter,Arial" font-weight="800" font-size="11" fill="#fff" data-bn data-bt data-max="104">Your brand</text><text x="237" y="62" font-family="-apple-system,Inter,Arial" font-weight="700" font-size="12" fill="#141414">Saved $40 ✓</text><rect x="237" y="72" width="70" height="5" rx="2.5" fill="#e3e3e3"/></g>
+          <g class="pl" data-p="product" data-h="2"><path d="M262 106q0-14 14-14t14 14" fill="none" stroke="#2E7DF6" stroke-width="3" data-bcs/><rect x="250" y="104" width="52" height="44" rx="4" fill="#2E7DF6" data-bc/><text x="276" y="130" text-anchor="middle" font-family="-apple-system,Inter,Arial" font-weight="800" font-size="10" fill="#fff" data-bn data-bt data-max="46">Your brand</text></g>
+        </g>
+        <text id="mkBand" x="180" y="604" text-anchor="middle" font-family="-apple-system,Inter,Arial" font-weight="600" font-size="9.5" letter-spacing="2.2" fill="rgba(241,233,218,.7)">SPLIT LIFE · ONE CHOICE · TWO LIVES</text>
+      </svg>
+      <p class="mk-note">A quick mock-up. In the real film, the story is written around your product.</p>
+    </div>
+  </section>
+
+<style>
+.ppv{margin:10px 0 100px;border-radius:30px;overflow:hidden;box-shadow:0 0 0 1px rgba(216,188,120,.45);background:linear-gradient(150deg,#13203a,#0d1424 55%,#2a1a14)}
+.ppv-top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);padding:clamp(28px,4vw,56px)}
+.ppv h2{font-size:clamp(36px,4.4vw,68px)}
+.rate{display:flex;align-items:baseline;gap:10px;margin:22px 0 6px}.rate b{font:700 clamp(56px,6vw,96px)/1 var(--sans);letter-spacing:-.05em;color:var(--amber)}.rate span{color:var(--mute)}
+.ms{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:20px}
+.ms button{min-height:84px;border-radius:16px;box-shadow:inset 0 0 0 1px var(--line);padding:12px;text-align:left;transition:all .3s}.ms button b{display:block;font-size:20px;font-weight:700;letter-spacing:-.02em}.ms button span{font-size:12.5px;color:var(--mute)}
+.ms button.on{background:var(--cream);color:#0A0E1A;box-shadow:none}.ms button.on span{color:#5a5347}
+.ppv-res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);margin-top:22px}.ppv-res div{padding:18px 10px 0 0}.ppv-res b{display:block;font:700 clamp(26px,2.8vw,40px)/1 var(--sans);letter-spacing:-.04em;font-variant-numeric:tabular-nums}.ppv-res span{font-size:12.5px;color:var(--mute)}
+.lad{border-top:1px solid var(--line);padding:clamp(28px,4vw,56px)}
+.lad-g{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;align-items:end;margin-top:26px}
+.lad-g div{display:flex;flex-direction:column;gap:10px}
+.lad-g i{display:block;border-radius:10px 10px 4px 4px;background:linear-gradient(180deg,rgba(241,190,117,.55),rgba(184,88,71,.35));transform-origin:bottom}
+.lad-g div.now i{background:linear-gradient(180deg,var(--gold),var(--orange));box-shadow:0 0 40px rgba(216,188,120,.35)}
+.lad-g b{font:700 clamp(18px,1.8vw,26px)/1 var(--sans);letter-spacing:-.03em}.lad-g span{font-size:12.5px;color:var(--mute);line-height:1.35}
+.lad-g .tag{align-self:flex-start;font:600 10.5px/1 var(--sans);letter-spacing:.06em;background:var(--gold);color:#0A0E1A;padding:6px 8px;border-radius:99px}
+@media(max-width:900px){.ppv-top{grid-template-columns:1fr}.ms{grid-template-columns:1fr 1fr}.lad-g{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.lad-g b{font-size:15px}.lad-g span{font-size:11px}}
+</style>
+  <section class="ppv" id="ppv" data-rv>
+    <div class="ppv-top">
+      <div>
+        <span class="idx">[ New ] &nbsp;Pay only for views</span>
+        <h2 style="margin-top:16px">You pay for views <em>delivered</em>. Nothing else.</h2>
+        <p class="lead" style="margin-top:18px">Pick a number of views. Your “Presented by” end card runs on every new film until Instagram counts them. You're billed at each milestone, with the Insights screenshots attached. If a milestone isn't reached, it isn't billed.</p>
+        <div class="rate"><b>$12</b><span>per 1,000 views · founding rate</span></div>
+        <p style="color:var(--mute);font-size:13px;margin:0">Sponsored creator posts on Instagram usually work out to about $6–18 per 1,000 views, and up to about $30 in finance niches.</p>
+      </div>
+      <div>
+        <span class="idx" style="color:var(--mute)">Choose your goal</span>
+        <div class="ms" id="ms"></div>
+        <div class="ppv-res"><div><b id="pCost">$0</b><span>billed in milestones</span></div><div><b id="pFilms">0</b><span>films, estimated</span></div><div><b id="pDays">0</b><span>days to deliver, estimated</span></div></div>
+        <p style="color:var(--mute);font-size:12.5px;margin-top:14px">Estimate uses 7 films a day and the average plays set in the planner below. Delivery time changes with real performance; the price per view doesn't.</p>
+        <button class="btn" data-plbrief data-plan="Pay per view" style="margin-top:10px" data-mag>Start a pay-per-view run <span class="ar">→</span></button>
+      </div>
+    </div>
+    <div class="lad">
+      <span class="idx">[ Our rate grows with us ]</span>
+      <p class="lead" style="margin-top:12px">Today's rate is locked for every run booked now. As the account passes each follower milestone, the price for new bookings steps up toward the market rate.</p>
+      <div class="lad-g" id="lad"></div>
+    </div>
+  </section>
+
+  <span class="idx">[ Placements ]</span>
+  <h2 data-split style="font-size:clamp(40px,5vw,76px);margin-top:18px;max-width:16ch">Or book a fixed placement.</h2>
+  <div class="plans" id="plans"></div>
+  <p style="color:var(--mute);font-size:13px;margin:0 0 10px">Founding-partner rates while the channel grows. Prices in USD. Sunday letter sponsorships open with the first issues.</p>
+
+  <section class="est">
+    <div>
+      <span class="idx">[ Plan a "Presented by" run ]</span>
+      <h2 style="font-size:clamp(34px,4vw,60px);margin:14px 0 18px">Pick your weeks.</h2>
+      <p class="lead">Every film that week ends on your name. From 14 December that's 35 films a week. All weeks below are open.</p>
+      <div class="wk" id="weeks" style="margin-top:26px"></div>
+    </div>
+    <div>
+      <div class="res"><div><b id="eFilms">0</b><span>films with your name</span></div><div><b id="ePlays">0</b><span>estimated plays</span></div><div><b id="eCpm">$0</b><span>per 1,000 plays</span></div></div>
+      <div class="res" style="margin-top:0;border-top:0"><div style="grid-column:1/-1"><b id="eTotal">$0</b><span>total at founding rates</span></div></div>
+      <label class="rng">Average plays per film: <b id="eAvgL" style="color:var(--ink)">1,200</b><input type="range" id="eAvg" min="300" max="20000" step="100" value="1200"></label>
+      <p style="color:var(--mute);font-size:12.5px;margin-top:14px">Estimate only. 1,200 is our average per Reel in the first week of December 2026; move the slider to see other numbers. Plays aren't guaranteed.</p>
+      <button class="btn" data-plbrief style="margin-top:14px" data-mag>Request these weeks <span class="ar">→</span></button>
+    </div>
+  </section>
+
+  <section style="padding:0 0 60px">
+    <span class="idx">[ Our rules ]</span>
+    <h2 data-split style="font-size:clamp(40px,5vw,76px);margin:18px 0 40px;max-width:16ch">Good for you. Fair to viewers.</h2>
+    <div class="rules">
+      <div data-rv><span class="idx">[ i ]</span><h3>Always labelled</h3><p>Every brand film is posted as a paid partnership. Viewers trust us because we never hide it.</p></div>
+      <div data-rv><span class="idx">[ ii ]</span><h3>Both lives stay honest</h3><p>Your product appears where it truly fits. Neither life becomes an ad, and you approve the script before animation starts.</p></div>
+      <div data-rv><span class="idx">[ iii ]</span><h3>Some brands we decline</h3><p>Gambling, tobacco and vaping, weapons, payday loans, get-rich-quick schemes and crypto promotions.</p></div>
+    </div>
+  </section>
+  <div class="faq" style="padding-top:20px"><h2 data-split>Questions</h2><div data-faq="partners"></div></div>
+</div>
+</div>
+
+<!-- ============================ ASK ============================ -->
+<div data-page="ask" hidden>
+<style>
+.ask{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:clamp(30px,5vw,80px);align-items:start;padding:10px 0 100px}
+.askc{position:sticky;top:110px;border-radius:28px;overflow:hidden;box-shadow:0 0 0 1px rgba(241,233,218,.18),0 50px 120px rgba(0,0,0,.5)}
+.askc .q{padding:26px 26px 22px;background:#0A0E1A;text-align:center}.askc .q small{font:600 10.5px/1 var(--sans);letter-spacing:.16em;color:var(--gold)}
+.askc .q p{font:700 clamp(20px,2vw,26px)/1.15 var(--sans);letter-spacing:-.02em;margin:12px 0 0;color:var(--cream);overflow-wrap:anywhere}
+.askc .o{min-height:150px;padding:26px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.askc .o1{background:linear-gradient(135deg,#1f3352,#17253A)}.askc .o2{background:linear-gradient(135deg,#B85847,#7a3d27)}
+.askc .o b{font:700 44px/1 var(--sans)}.askc .o span{font:600 clamp(17px,1.6vw,21px)/1.25 var(--sans);overflow-wrap:anywhere}
+.askc .bar{height:6px;border-radius:3px;background:rgba(255,255,255,.18);overflow:hidden}.askc .bar i{display:block;height:100%;background:var(--cream);width:0}
+.askc .f{padding:14px 26px;background:#0A0E1A;display:flex;justify-content:space-between;font-size:12px;color:var(--mute)}
+.steps4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);margin:30px 0 80px}
+.steps4 div{padding:30px 20px 0 0}.steps4 b{font:700 40px/1 var(--sans);color:var(--gold)}.steps4 h3{font-size:22px;margin:12px 0 8px}.steps4 p{color:var(--mute);margin:0;font-size:14.5px}
+#askTiers{grid-template-columns:repeat(3,minmax(0,1fr));padding-top:0}@media(max-width:620px){#askTiers{grid-template-columns:1fr}}
+@media(max-width:900px){.ask{grid-template-columns:1fr}.askc{position:relative;top:0}.steps4{grid-template-columns:1fr 1fr}.steps4 div{padding-bottom:20px}}
+</style>
+<section class="ph"><div class="wrap">
+  <span class="idx">[ Ask the crowd ] &nbsp;Your dilemma, animated</span>
+  <h1 data-split style="margin-top:20px">Can't choose? Let the <em>crowd</em> decide.</h1>
+  <div class="ph-row"><p class="lead">Send us a choice you're stuck on. We animate both lives side by side, post it, and our followers vote 1 or 2 in the comments. You get the film and the verdict.</p><button class="btn" data-goto="askForm" data-mag>Send your dilemma <span class="ar">↓</span></button></div>
+</div></section>
+<div class="wrap">
+  <div class="steps4">
+    <div data-rv><b>1</b><h3>Send it</h3><p>Your choice in one line and the two options. Names and details can be changed so it stays private.</p></div>
+    <div data-rv><b>2</b><h3>We split it</h3><p>We write both lives with honest gifts and costs, then animate the film.</p></div>
+    <div data-rv><b>3</b><h3>The crowd votes</h3><p>It goes live on Instagram and viewers answer 1 or 2 in the comments for 48 hours.</p></div>
+    <div data-rv><b>4</b><h3>You get the verdict</h3><p>We count the votes and send you the result with the film to keep. The final call is still yours.</p></div>
+  </div>
+  <section class="ask" id="askForm">
+    <div>
+      <div class="tiers" id="askTiers"></div>
+      <form class="bform" id="aform" novalidate style="margin-top:10px">
+        <label class="full">Your dilemma<input name="q" maxlength="90" required placeholder="Should I move abroad for the job?"></label>
+        <label>Option 1<input name="a" maxlength="40" required placeholder="Take the job abroad"></label>
+        <label>Option 2<input name="b" maxlength="40" required placeholder="Stay near family"></label>
+        <label>Credit me as<input name="who" maxlength="40" placeholder="@yourhandle, or leave empty to stay anonymous"></label>
+        <label>Email for the verdict<input name="email" type="email" required autocomplete="email"></label>
+        <label class="full">Anything we should know<textarea name="more" rows="3" placeholder="Age, situation, what scares you about each option. We change names and details."></textarea></label>
+        <label class="full">Plan<select name="plan"><option value="free">Free: enter the weekly pick</option><option value="guaranteed" selected>Guaranteed: animated within 7 days ($39)</option><option value="express">Express: within 48 hours ($79)</option></select></label>
+        <div class="full" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><button class="btn" type="submit" data-mag>Send my dilemma <span class="ar">→</span></button><span id="aErr" style="color:var(--amber);font-size:14px"></span></div>
+        <div class="out" id="aOut" hidden></div>
+        <p class="full" style="color:var(--mute);font-size:12.5px;margin:0">We don't animate dilemmas about self-harm, anything illegal, or real people who haven't agreed. If you're going through something serious, please talk to someone you trust or a professional.</p>
+      </form>
+    </div>
+    <div class="askc" aria-live="polite">
+      <div class="q"><small>ASK THE CROWD · LIVE PREVIEW</small><p id="aQ">Should I move abroad for the job?</p></div>
+      <div class="o o1"><b>1</b><span id="aA">Take the job abroad</span><div class="bar"><i id="aB1"></i></div></div>
+      <div class="o o2"><b>2</b><span id="aB">Stay near family</span><div class="bar"><i id="aB2"></i></div></div>
+      <div class="f"><span id="aWho">Anonymous</span><span>Vote 1 or 2 in the comments</span></div>
+    </div>
+  </section>
+  <div class="faq" style="padding-top:0"><h2 data-split>Questions</h2><div data-faq="ask"></div></div>
+</div>
+</div>
+
+<!-- ============================ FILMS ============================ -->
+<div data-page="films" hidden>
+<style>
+.ph{padding:clamp(140px,22vh,220px) 0 clamp(40px,6vh,70px)}
+.ph h1{font-size:clamp(52px,9.4vw,160px);font-weight:700;letter-spacing:-.05em;line-height:.95}
+.ph-row{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-top:34px}
+.flt{position:sticky;top:76px;z-index:20;background:rgba(10,14,26,.8);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-block:1px solid var(--line)}
+.flt .wrap{display:flex;gap:12px;align-items:center;padding-block:12px;flex-wrap:wrap}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1 1 400px}.chips button{flex:none;min-height:40px;padding:0 16px;border-radius:99px;box-shadow:inset 0 0 0 1px var(--line);font-size:14px;color:var(--mute);transition:all .3s}
+.chips button.on,.chips button:hover{background:var(--cream);color:#0A0E1A;box-shadow:none}
+.flt input{width:220px;min-height:42px;border-radius:99px;padding:8px 18px;font-size:16px}
+.seg{display:flex;padding:3px;border-radius:99px;box-shadow:inset 0 0 0 1px var(--line)}.seg button{min-height:36px;padding:0 14px;border-radius:99px;font-size:13px;color:var(--mute)}.seg button.on{background:rgba(241,233,218,.12);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,40vw),1fr));gap:clamp(14px,1.8vw,28px) clamp(12px,1.4vw,22px);padding-block:44px 120px}
+.empty{padding:80px 0;text-align:center;color:var(--mute);grid-column:1/-1}
+</style>
+<section class="ph"><div class="wrap">
+  <span class="idx">[ Archive ] &nbsp;<span id="fCount">24</span> films</span>
+  <h1 data-split style="margin-top:20px">Every life <em>we've</em> split.</h1>
+  <div class="ph-row"><p class="lead">The same person, the same moment, two choices. Some films jump across the years; others follow one single day. Tap a film to watch both lives and pick yours.</p><a class="btn ghost" data-ig href="https://www.instagram.com/twotommrowsfilms/" target="_blank" rel="noopener" data-mag>New films daily on Instagram ↗</a></div>
+</div></section>
+<div class="flt"><div class="wrap">
+  <div class="chips" id="chips" role="toolbar" aria-label="Filter by theme"></div>
+  <div class="seg" id="kindSeg" role="group" aria-label="Kind of film"><button class="on" data-k="all">All</button><button data-k="age-jump">Across years</button><button data-k="in-the-moment">One day</button></div>
+  <input id="fSearch" type="search" placeholder="Search a choice…" aria-label="Search films">
+</div></div>
+<div class="wrap"><div class="grid" id="grid"></div></div>
+</div>
+
+<!-- ============================ CLUB ============================ -->
+<div data-page="club" hidden>
+<style>
+.tg{display:inline-flex;padding:4px;border-radius:99px;box-shadow:inset 0 0 0 1px var(--line);position:relative}
+.tg button{position:relative;z-index:1;min-height:44px;padding:0 22px;border-radius:99px;font-size:14px;color:var(--mute);transition:color .4s}.tg button.on{color:#0A0E1A}
+.tg i{position:absolute;top:4px;bottom:4px;left:4px;border-radius:99px;background:var(--cream);transition:transform .5s var(--ease),width .5s var(--ease)}
+.tg small{color:var(--gold);margin-left:6px;font-size:12px}.tg button.on small{color:#7a5a1a}
+.tiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.4vw,20px);padding:50px 0 40px}
+.tier{position:relative;border-radius:26px;padding:30px 26px;display:flex;flex-direction:column;gap:22px;box-shadow:0 0 0 1px var(--line);background:rgba(241,233,218,.025);overflow:hidden}
+.tier.hot{background:linear-gradient(170deg,#1c2c47,#121c30);box-shadow:0 0 0 1px rgba(216,188,120,.5)}
+.tier.fnd{background:linear-gradient(170deg,#6a3322,#2a1a14);box-shadow:0 0 0 1px rgba(241,190,117,.4)}
+.tier h3{font-size:30px}.tier .who{color:var(--mute);font-size:14px;margin-top:6px;min-height:44px}
+.price{display:flex;align-items:baseline;gap:6px}.price b{font:600 64px/1 var(--serif);letter-spacing:-.04em;font-variant-numeric:tabular-nums}.price span{color:var(--mute);font-size:14px}
+.tier ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;font-size:14.5px;flex:1}.tier li{display:flex;gap:10px}.tier li::before{content:"";flex:none;width:14px;height:1px;background:var(--gold);margin-top:11px}
+.tier .btn{justify-content:center;width:100%}
+.badge{position:absolute;top:18px;right:18px;font:600 11px/1 var(--sans);padding:7px 10px;border-radius:99px;background:var(--gold);color:#0A0E1A}
+.seats{height:4px;border-radius:2px;background:rgba(241,233,218,.15);overflow:hidden}.seats i{display:block;height:100%;width:0;background:var(--amber)}
+@media(max-width:1100px){.tiers{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.tiers{grid-template-columns:1fr}}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;padding:80px 0;border-top:1px solid var(--line)}
+.how h3{font-size:28px;margin:14px 0 10px}.how p{color:var(--mute)}
+@media(max-width:800px){.how{grid-template-columns:1fr;gap:28px}}
+.faq{padding:40px 0 140px}.faq h2{font-size:clamp(40px,5vw,72px);margin-bottom:30px}
+.qa{border-top:1px solid var(--line)}.qa:last-child{border-bottom:1px solid var(--line)}
+.qa button{width:100%;display:flex;justify-content:space-between;gap:20px;text-align:left;padding:26px 0;font:500 clamp(19px,1.8vw,24px)/1.3 var(--serif)}
+.qa button i{font:500 14px var(--sans);color:var(--gold);font-style:normal;flex:none}
+.qa .ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}.qa .ans>div{overflow:hidden}.qa .ans p{color:var(--mute);max-width:70ch;padding-bottom:26px;margin:0}
+.qa.open .ans{grid-template-rows:1fr}
+</style>
+<section class="ph"><div class="wrap">
+  <span class="idx">[ Membership ] &nbsp;The Other Life Club</span>
+  <h1 data-split style="margin-top:20px">Live the <em>other</em> life first.</h1>
+  <div class="ph-row"><p class="lead">Members see films before anyone else, vote on the dilemmas we animate next, and keep this studio independent. Cancel any time.</p>
+  <div class="tg" id="billTg" role="group" aria-label="Billing period"><i></i><button class="on" data-b="m">Monthly</button><button data-b="y">Yearly<small>2 months free</small></button></div></div>
+</div></section>
+<div class="wrap">
+  <div class="tiers" id="tiers"></div>
+  <div class="how">
+    <div data-rv><span class="idx">[ i ]</span><h3>Join in a minute</h3><p>Checkout is handled by a secure payment provider. You get a welcome email with everything you need.</p></div>
+    <div data-rv><span class="idx">[ ii ]</span><h3>Perks, every week</h3><p>Early films, votes and behind-the-scenes arrive by email and through a members-only Instagram list.</p></div>
+    <div data-rv><span class="idx">[ iii ]</span><h3>Leave whenever</h3><p>No contracts. Cancel from your receipt email and keep everything until the end of the period.</p></div>
+  </div>
+  <div class="faq"><h2 data-split>Questions</h2><div data-faq="club"></div></div>
+</div>
+</div>
+
+<!-- ============================ STUDIO ============================ -->
+<div data-page="studio" hidden>
+<style>
+.aud{display:flex;gap:8px;flex-wrap:wrap;margin:50px 0 30px}
+.aud button{min-height:48px;padding:0 22px;border-radius:99px;box-shadow:inset 0 0 0 1px var(--line);font-size:15px;color:var(--mute);transition:all .3s}.aud button.on{background:var(--cream);color:#0A0E1A}
+.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.4vw,20px);padding-bottom:40px}
+.pkc{border-radius:26px;padding:32px 28px;box-shadow:0 0 0 1px var(--line);display:flex;flex-direction:column;gap:18px;background:rgba(241,233,218,.025)}
+.pkc.hot{background:linear-gradient(170deg,#6a3322,#2a1a14)}
+.pkc h3{font-size:30px}.pkc .price b{font-size:56px}.pkc .was{color:var(--mute);text-decoration:line-through;font-size:14px}
+.pkc ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;font-size:14.5px;flex:1}.pkc li{display:flex;gap:10px}.pkc li::before{content:"";flex:none;width:14px;height:1px;background:var(--gold);margin-top:11px}
+@media(max-width:1000px){.pk{grid-template-columns:1fr}}
+.proc{position:relative;padding:100px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:50px}
+.proc h2{font-size:clamp(40px,5vw,76px);position:sticky;top:120px;align-self:start}
+.fork{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;opacity:.5}
+.steps{display:grid;gap:56px;position:relative}
+.step{display:grid;grid-template-columns:70px minmax(0,1fr);gap:20px}.step b{font:600 48px/1 var(--serif);color:var(--gold)}.step h3{font-size:30px;margin-bottom:10px}.step p{color:var(--mute);margin:0}
+@media(max-width:800px){.proc{grid-template-columns:1fr}.proc h2{position:static}}
+.kit{padding:100px 0;border-top:1px solid var(--line)}
+.kit-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:44px;border-top:1px solid var(--line)}
+.kit-g div{padding:30px 22px 30px 0;border-bottom:1px solid var(--line)}.kit-g b{display:block;font:600 clamp(30px,3vw,46px)/1.05 var(--serif);margin-bottom:8px}.kit-g span{color:var(--mute);font-size:14px}
+@media(max-width:800px){.kit-g{grid-template-columns:1fr 1fr}}
+.brief{padding:100px 0 140px;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:50px}
+.brief h2{font-size:clamp(40px,5vw,76px)}
+.bform{display:grid;grid-template-columns:1fr 1fr;gap:14px}.bform .full{grid-column:1/-1}
+.bform label{display:grid;gap:8px;font-size:13px;color:var(--mute)}
+.out{grid-column:1/-1;border-radius:18px;padding:22px;background:rgba(241,233,218,.05);box-shadow:0 0 0 1px var(--line)}
+.out pre{white-space:pre-wrap;font:14px/1.6 var(--sans);margin:12px 0 16px;max-height:260px;overflow:auto}
+@media(max-width:800px){.brief{grid-template-columns:1fr}.bform{grid-template-columns:1fr}}
+</style>
+<section class="ph"><div class="wrap">
+  <span class="idx">[ Studio ] &nbsp;Commissions &amp; partnerships</span>
+  <h1 data-split style="margin-top:20px">Your story, <em>split</em> in two.</h1>
+  <div class="ph-row"><p class="lead">We make Split Life films to order: for brands that want to be part of a story people finish, for people who want one choice of theirs animated both ways, and for teachers who want a better way to talk about decisions.</p><button class="btn" data-goto="brief" data-mag>Start a brief <span class="ar">→</span></button></div>
+</div></section>
+<div class="wrap">
+  <div class="aud" id="aud" role="tablist" aria-label="Who is it for"><button class="on" data-a="brands" role="tab" aria-selected="true">For brands</button><button data-a="people" role="tab" aria-selected="false">As a gift</button><button data-a="schools" role="tab" aria-selected="false">For classrooms</button><button data-a="teams" role="tab" aria-selected="false">For teams</button></div>
+  <div class="pk" id="pk"></div>
+  <p style="color:var(--mute);font-size:13px;margin:0 0 20px">Founding rates apply to the first partners while the channel grows. Every paid partnership is labelled as one on Instagram.</p>
+
+  <section class="proc">
+    <svg class="fork" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><path id="forkA" d="M0 120 C300 120 360 120 420 300 S520 700 1000 640" fill="none" stroke="#D8BC78" stroke-width="1.5" vector-effect="non-scaling-stroke"/><path id="forkB" d="M0 120 C300 120 360 120 430 360 S640 900 1000 920" fill="none" stroke="#D77B4A" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>
+    <h2 data-split>From one moment to <em>two</em> lives.</h2>
+    <div class="steps">
+      <div class="step" data-rv><b>i</b><div><h3>The brief</h3><p>You tell us the moment, the audience and what should stay true. A twenty-minute call or a written brief, your choice.</p></div></div>
+      <div class="step" data-rv><b>ii</b><div><h3>Two scripts, one story</h3><p>We write both lives beat by beat, with honest gifts and costs on each side. You approve the script before a frame is drawn.</p></div></div>
+      <div class="step" data-rv><b>iii</b><div><h3>Animation</h3><p>Characters, sets, speech bubbles, the age strip, licensed music. One round of notes on the cut.</p></div></div>
+      <div class="step" data-rv><b>iv</b><div><h3>Delivery</h3><p>Masters in the formats you need, the cover, the caption and the rights in writing. Brand films also go live on our Instagram.</p></div></div>
+    </div>
+  </section>
+
+  <section class="kit">
+    <span class="idx">[ Media kit ]</span>
+    <h2 data-split style="font-size:clamp(40px,5vw,76px);margin-top:18px;max-width:16ch">Where your story would live.</h2>
+    <div class="kit-g">
+      <div data-rv><b>9:16</b><span>Vertical split screen, 28 to 35 seconds</span></div>
+      <div data-rv><b>5 a day</b><span>New Reels on Instagram from 14 December 2026</span></div>
+      <div data-rv><b>≈1.2K</b><span>Average plays per Reel, first week of December 2026</span></div>
+      <div data-rv><b>1 or 2</b><span>Every film ends with a question, so viewers answer in the comments</span></div>
+    </div>
+    <p style="color:var(--mute);font-size:13px;margin-top:16px">Early numbers from a young account, shared as they are. Ask for the current figures in your brief.</p>
+  </section>
+
+  <section class="brief" id="brief">
+    <div><span class="idx">[ Brief ]</span><h2 data-split style="margin-top:18px">Tell us the <em>moment</em>.</h2><p class="lead" style="margin-top:24px">We answer every brief within two working days with a first idea for both lives and a fixed quote.</p></div>
+    <form class="bform" id="bform" novalidate>
+      <label>I'm writing as<select name="type"><option>A brand or company</option><option>Someone ordering a gift</option><option>A teacher or school</option><option>Something else</option></select></label>
+      <label>Budget<select name="budget"><option>Under $250</option><option>$250 – $1,000</option><option>$1,000 – $3,000</option><option>$3,000+</option></select></label>
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label class="full">Company or occasion<input name="org" placeholder="e.g. a savings app, our 10th anniversary"></label>
+      <label class="full">The moment you want split in two<textarea name="msg" rows="4" required placeholder="The choice, who makes it, and what each life should show."></textarea></label>
+      <div class="full" style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><button class="btn" type="submit" data-mag>Send the brief <span class="ar">→</span></button><span id="bErr" style="color:var(--amber);font-size:14px"></span></div>
+      <div class="out" id="bOut" hidden></div>
+    </form>
+  </section>
+  <div class="faq" style="padding-top:0"><h2 data-split>Questions</h2><div data-faq="studio"></div></div>
+</div>
+</div>
+
+<!-- ============================ SHOP ============================ -->
+<div data-page="shop" hidden>
+<style>
+.prods{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(12px,1.4vw,20px);padding:40px 0 140px}
+.pr{grid-column:span 2;display:flex;flex-direction:column;gap:16px}.pr.wide{grid-column:span 3}
+.pr-m{position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;display:grid;place-items:center;box-shadow:0 0 0 1px var(--line)}
+.pr.wide .pr-m{aspect-ratio:16/11}
+.pr-m svg{width:72%;height:72%;transition:transform 1.2s var(--ease)}.pr:hover .pr-m svg{transform:scale(1.05) rotate(-1.5deg)}
+.pr-h{display:flex;justify-content:space-between;gap:16px;align-items:baseline}.pr-h h3{font-size:26px}.pr-h b{font:600 24px var(--serif);white-space:nowrap}
+.pr p{color:var(--mute);margin:0;font-size:14.5px}.pr .btn{align-self:flex-start}
+.pr-t{position:absolute;left:16px;top:16px;font:500 11px/1 var(--sans);padding:7px 10px;border-radius:99px;background:rgba(10,14,26,.6);backdrop-filter:blur(8px)}
+@media(max-width:1000px){.pr,.pr.wide{grid-column:span 3}}@media(max-width:620px){.prods{grid-template-columns:1fr}.pr,.pr.wide{grid-column:auto}}
+</style>
+<section class="ph"><div class="wrap">
+  <span class="idx">[ Shop ] &nbsp;Objects for decisions</span>
+  <h1 data-split style="margin-top:20px">Keep a <em>choice</em> close.</h1>
+  <div class="ph-row"><p class="lead">Small things for the moments in between: a journal to write both tomorrows down, wallpapers from the films, and the question that ends every one of them.</p></div>
+</div></section>
+<div class="wrap"><div class="prods" id="prods"></div></div>
+</div>
+
+<!-- ============================ ABOUT ============================ -->
+<div data-page="about" hidden>
+<style>
+.ab-big{padding:20px 0 100px}.ab-big p{font:600 clamp(26px,3.4vw,50px)/1.15 var(--serif);letter-spacing:-.02em;max-width:24ch}
+.prin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
+.prin div{padding:44px 40px 44px 0;border-bottom:1px solid var(--line)}.prin div:nth-child(odd){border-right:1px solid var(--line)}.prin div:nth-child(even){padding-left:40px}
+.prin h3{font-size:clamp(28px,2.6vw,40px);margin:14px 0 12px}.prin p{color:var(--mute);margin:0;max-width:44ch}
+@media(max-width:800px){.prin{grid-template-columns:1fr}.prin div:nth-child(odd){border-right:0}.prin div:nth-child(even){padding-left:0}}
+.split-demo{margin:110px 0;display:grid;grid-template-rows:1fr 1fr;border-radius:28px;overflow:hidden;height:min(80vh,640px);position:relative}
+.split-demo>div{display:flex;align-items:center;padding:0 clamp(24px,5vw,70px)}.split-demo .t{background:linear-gradient(90deg,#17253A,#1f3352)}.split-demo .b{background:linear-gradient(90deg,#B85847,#D77B4A)}
+.split-demo span{font:600 clamp(36px,6vw,96px)/1 var(--serif);letter-spacing:-.03em;white-space:nowrap}
+.split-demo .tag{position:absolute;left:50%;top:50%;translate:-50% -50%;background:var(--gold);color:#0A0E1A;font:600 13px/1 var(--sans);padding:10px 16px;border-radius:8px;letter-spacing:.06em}
+</style>
+<section class="ph"><div class="wrap">
+  <span class="idx">[ About ] &nbsp;Two Tomorrows Films</span>
+  <h1 data-split style="margin-top:20px">A studio of <em>small</em> moments.</h1>
+</div></section>
+<div class="wrap">
+  <div class="ab-big"><p data-scrub>Two Tomorrows Films makes original animated shorts about the small choices that quietly shape a life. Every film shows the same person in the same moment, then lets two decisions run side by side, through the years or through a single day.</p></div>
+  <div class="prin">
+    <div data-rv><span class="idx">[ i ]</span><h3>Neither life is wrong</h3><p>Every timeline gets its gifts and its costs. We show where a choice leads and trust you with the rest.</p></div>
+    <div data-rv><span class="idx">[ ii ]</span><h3>Consequences, not lectures</h3><p>No narrator telling you what to think. Speech bubbles, a phone screen, an age strip, and time doing its work.</p></div>
+    <div data-rv><span class="idx">[ iii ]</span><h3>Original, every time</h3><p>Every story is written for us, never borrowed from another channel. Music comes from a licensed library and is credited on each film.</p></div>
+    <div data-rv><span class="idx">[ iv ]</span><h3>Made daily, made with care</h3><p>New lives every day, each one checked frame by frame before it goes out.</p></div>
+  </div>
+  <div class="split-demo" id="splitDemo" aria-hidden="true"><div class="t"><span class="sd1">Scrolled until 2 AM</span></div><div class="b"><span class="sd2">Phone off at ten</span></div><div class="tag">AGE 34</div></div>
+  <div class="faq"><h2 data-split>Questions</h2><div data-faq="about"></div></div>
+</div>
+</div>
+</main>
+
+<!-- ============================ NEWSLETTER + FOOTER ============================ -->
+<style>
+.nl{position:relative;padding:clamp(100px,16vh,170px) 0;overflow:hidden;border-top:1px solid var(--line)}
+.nl::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 80% at 50% 120%,rgba(215,123,74,.28),transparent 70%),radial-gradient(60% 80% at 50% -20%,rgba(83,122,154,.28),transparent 70%);z-index:-1}
+.nl .wrap{text-align:center;display:grid;justify-items:center;gap:26px}
+.nl h2{font-size:clamp(46px,8vw,128px);letter-spacing:-.04em}
+.nlf{display:flex;gap:8px;width:min(560px,100%);padding:6px;border-radius:99px;box-shadow:inset 0 0 0 1px var(--line);background:rgba(241,233,218,.04)}
+.nlf input{border:0;background:none;min-height:48px;border-radius:99px}.nlf .btn{flex:none}
+.nl-msg{min-height:24px;color:var(--mute);font-size:14px;max-width:52ch}
+footer{padding:70px 0 30px;border-top:1px solid var(--line);overflow:hidden}
+.ft{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:30px}
+.ft h4{font:500 12px/1 var(--sans);letter-spacing:.08em;color:var(--gold);margin:0 0 18px}
+.ft a,.ft button{display:block;text-decoration:none;color:var(--mute);padding:6px 0;font-size:15px;transition:color .3s;text-align:left}.ft a:hover,.ft button:hover{color:var(--ink)}
+.ft p{color:var(--mute);font-size:14px;max-width:36ch}
+.wm{position:relative;margin-top:70px;height:clamp(80px,17vw,290px);user-select:none}
+.wm span{position:absolute;inset:0;font:600 clamp(48px,12.6vw,230px)/1 var(--serif);letter-spacing:-.05em;white-space:nowrap;text-align:center;will-change:transform}
+.wm .wt{clip-path:inset(0 0 50% 0);color:var(--cream)}.wm .wb{clip-path:inset(50% 0 0 0);color:var(--orange)}
+.fb{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--mute);font-size:13px;margin-top:30px;padding-top:24px;border-top:1px solid var(--line)}
+@media(max-width:800px){.ft{grid-template-columns:1fr 1fr}.ft>div:first-child{grid-column:1/-1}.nlf{flex-direction:column;border-radius:24px}.nlf .btn{justify-content:center}}
+</style>
+<section class="nl" id="newsletter">
+  <div class="wrap">
+    <span class="idx">[ The Sunday letter ] &nbsp;Free</span>
+    <h2 data-split>One choice.<br><em>Every</em> Sunday.</h2>
+    <p class="lead" style="text-align:center">A weekly dilemma, the life of the week, and first word on new films, drops and club seats. One email, no noise.</p>
+    <form class="nlf" data-nl="footer" novalidate><input type="email" name="email" placeholder="Your email" aria-label="Your email" required autocomplete="email"><button class="btn" type="submit" data-mag>Subscribe <span class="ar">→</span></button></form>
+    <p class="nl-msg" aria-live="polite"></p>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div><a class="logo" href="#home" style="padding:0;color:var(--ink)"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16h11c4 0 5-9 11-9h6" fill="none" stroke="#D8BC78" stroke-width="1.6"/><path d="M13 16c4 0 5 9 11 9h6" fill="none" stroke="#D77B4A" stroke-width="1.6"/><circle cx="13" cy="16" r="2.4" fill="#F1E9DA"/></svg>Two Tomorrows</a><p style="margin-top:20px">Original animated films about the small choices that shape a life. Which one are you?</p></div>
+      <div><h4>Read &amp; watch</h4><a href="#books">Books on NVIDIA</a><a href="#films">All films</a><a data-ig href="https://www.instagram.com/twotommrowsfilms/" target="_blank" rel="noopener">Instagram ↗</a><a href="#ask">Ask the crowd</a><a href="#about">About the studio</a></div>
+      <div><h4>Support</h4><a href="#club">The Other Life Club</a><a href="#" id="tipLink" hidden target="_blank" rel="noopener">Tip the studio ↗</a><a href="#shop">Shop</a><a href="#studio">Commission a film</a></div>
+      <div><h4>Studio</h4><a href="#partners">Your brand in our films</a><a href="#studio">Classroom licences</a><button data-legal="privacy">Privacy</button><button data-legal="terms">Terms</button></div>
+    </div>
+    <div class="wm" id="wm" aria-hidden="true"><span class="wt">Two Tomorrows</span><span class="wb">Two Tomorrows</span></div>
+    <div class="fb"><span>© 2026 Two Tomorrows Films. All films are original works.</span><span>Music in our films comes from the Pixabay library and is credited on each film.</span></div>
+  </div>
+</footer>
+
+<!-- ============================ MODALS ============================ -->
+<style>
+.fm{position:fixed;inset:0;z-index:160;display:grid;place-items:center;padding:20px}
+.fm-bg{position:absolute;inset:0;background:rgba(6,8,15,.88);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.fm-box{position:relative;display:grid;grid-template-columns:auto minmax(0,380px);gap:clamp(20px,3vw,44px);align-items:center;max-height:100%;width:min(940px,100%)}
+.fm-v{position:relative;height:min(84vh,780px);aspect-ratio:9/16;border-radius:24px;overflow:hidden;background:#000;box-shadow:0 0 0 1px var(--line)}
+.fm-v video{width:100%;height:100%;object-fit:cover}
+.fm-snd{position:absolute;right:12px;bottom:12px;min-height:40px;padding:0 14px;border-radius:99px;background:rgba(10,14,26,.7);backdrop-filter:blur(8px);font-size:13px}
+.fm-i h3{font-size:clamp(28px,3vw,42px);margin:14px 0 22px}
+.vote{display:grid;gap:10px;margin:22px 0}
+.vote button{display:flex;justify-content:space-between;align-items:center;gap:14px;text-align:left;min-height:60px;padding:12px 20px;border-radius:16px;box-shadow:inset 0 0 0 1px var(--line);transition:all .3s}
+.vote button b{font:600 30px/1 var(--serif)}.vote button[data-v="1"]:hover,.vote button[data-v="1"].on{background:#17253A;box-shadow:inset 0 0 0 1px var(--blue)}
+.vote button[data-v="2"]:hover,.vote button[data-v="2"].on{background:#5e2c1d;box-shadow:inset 0 0 0 1px var(--orange)}
+.fm-a{display:flex;gap:8px;flex-wrap:wrap}.fm-a .btn{min-height:44px;padding:0 18px;font-size:14px}
+.fm-c{color:var(--mute);font-size:12.5px;margin-top:20px}
+.fm-x{position:absolute;top:18px;right:18px;z-index:2;width:48px;height:48px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--line);font-size:20px;background:rgba(10,14,26,.6)}
+.fm-nav{display:flex;gap:8px;margin-top:18px}.fm-nav button{width:48px;height:48px;border-radius:50%;box-shadow:inset 0 0 0 1px var(--line)}
+@media(max-width:760px){.fm{place-items:start center;overflow-y:auto}.fm-box{grid-template-columns:1fr;justify-items:center;padding-top:50px}.fm-v{height:62vh}.fm-i{width:100%}}
+.mo{position:fixed;inset:0;z-index:170;display:grid;place-items:center;padding:20px}
+.mo-box{position:relative;width:min(560px,100%);max-height:86vh;overflow:auto;border-radius:26px;padding:clamp(28px,4vw,44px);background:var(--bg2);box-shadow:0 0 0 1px var(--line),0 40px 120px rgba(0,0,0,.6)}
+.mo-box h3{font-size:clamp(28px,3vw,40px);margin-bottom:14px}.mo-box p{color:var(--mute)}
+.mo-box .nlf{margin-top:20px}
+.toast{position:fixed;left:50%;bottom:28px;translate:-50% 0;z-index:190;background:var(--cream);color:#0A0E1A;padding:12px 20px;border-radius:99px;font-size:14px;font-weight:500;opacity:0;transform:translateY(20px);transition:all .4s var(--ease);pointer-events:none}.toast.on{opacity:1;transform:none}
+</style>
+<div class="fm" id="fm" hidden role="dialog" aria-modal="true" aria-labelledby="fmT">
+  <div class="fm-bg" data-close></div>
+  <button class="fm-x" data-close aria-label="Close">✕</button>
+  <div class="fm-box">
+    <div class="fm-v"><video id="fmV" playsinline loop></video><button class="fm-snd" id="fmSnd">Sound on</button></div>
+    <div class="fm-i">
+      <span class="idx" id="fmN"></span>
+      <h3 id="fmT"></h3>
+      <span class="idx" style="color:var(--mute)">Which one are you?</span>
+      <div class="vote" id="fmVote"><button data-v="1"><span id="fmL1"></span><b>1</b></button><button data-v="2"><span id="fmL2"></span><b>2</b></button></div>
+      <div class="fm-a"><button class="btn" id="fmCopy">Copy link</button><a class="btn ghost" data-ig href="https://www.instagram.com/twotommrowsfilms/" target="_blank" rel="noopener">Comment on Instagram ↗</a></div>
+      <p style="font-size:13px;color:var(--mute);margin:16px 0 0"><a href="#" data-buy="license" data-title="License this film" style="color:var(--ink)">License this film</a> &nbsp;·&nbsp; <a href="#ask" style="color:var(--ink)" data-close-film>Stuck on a choice? Ask the crowd</a></p>
+      <div class="fm-nav"><button id="fmPrev" aria-label="Previous film">←</button><button id="fmNext" aria-label="Next film">→</button></div>
+      <p class="fm-c" id="fmC"></p>
+    </div>
+  </div>
+</div>
+<div class="mo" id="mo" hidden role="dialog" aria-modal="true"><div class="fm-bg" data-close></div><div class="mo-box" id="moBox"></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+{
+/* ================= CONFIG: paste your links here to switch revenue on ================= */
+const CONFIG = {
+  instagram: 'https://www.instagram.com/twotommrowsfilms/',
+  email: '',                 // e.g. 'studio@yourdomain.com' (shown on briefs)
+  newsletterEndpoint: '',    // POST {email, source}: Buttondown / Kit / Formspree / Beehiiv form URL
+  briefEndpoint: '',         // POST brief JSON: Formspree / Basin / Getform URL
+  amazonTag: '',             // optional Amazon Associates tag, e.g. 'twotomorrows-20' (adds the required disclosure)
+  links: {                   // Stripe Payment Links, Lemon Squeezy, Gumroad or Ko-fi URLs
+    insider_m:'', insider_y:'', patron_m:'', patron_y:'', founding:'',
+    journal:'', wallpapers:'', print:'', tee:'', gift:'',
+    brand_one:'', brand_series:'', personal:'', class_teacher:'', class_school:'',
+    presented_week:'', cameo:'', series_month:'', license:'', dilemma:'', dilemma_express:'', ppv:'', team_library:'', tip:''
+  }
+};
+/* ===================================================================================== */
+const FILMS = [{"id":"sl001","n":1,"title":"Same first paycheck. Two very different lives.","hook":["SAME FIRST PAYCHECK.","TWO VERY DIFFERENT LIVES."],"top":"SPENT IT ALL","bottom":"SAVED HALF","theme":"life","kind":"age-jump","part":null,"credit":"Music: Motivation by AtlasAudio (Pixabay)","dur":30},{"id":"sl002","n":2,"title":"Same new phone. Two very different nights.","hook":["SAME NEW PHONE.","TWO VERY DIFFERENT NIGHTS."],"top":"SCROLLED ALL NIGHT","bottom":"PHONE OFF AT 10","theme":"life","kind":"age-jump","part":null,"credit":"Music: Business Promotion by MickeysCat (Pixabay)","dur":30},{"id":"sl003","n":3,"title":"Same big promotion. Two very different dads.","hook":["SAME BIG PROMOTION.","TWO VERY DIFFERENT DADS."],"top":"SAID YES TO ALL","bottom":"KEPT SUNDAYS FREE","theme":"life","kind":"age-jump","part":null,"credit":"Music: Abstract Lofi by ZephiraMusic (Pixabay)","dur":30},{"id":"sl004","n":4,"title":"Same text from a friend. Two very different replies.","hook":["SAME TEXT FROM A FRIEND.","TWO VERY DIFFERENT REPLIES."],"top":"ALWAYS NEXT TIME","bottom":"ALWAYS SAID YES","theme":"life","kind":"age-jump","part":null,"credit":"Music: Chain Reaction by Whvle (Pixabay)","dur":30},{"id":"sl005","n":5,"title":"Same new neighbor. Two very different hellos.","hook":["SAME NEW NEIGHBOR.","TWO VERY DIFFERENT HELLOS."],"top":"KEPT THE DOOR SHUT","bottom":"KNOCKED ON DAY ONE","theme":"life","kind":"age-jump","part":null,"credit":"Music: Cooking Vlog by The Mountain (Pixabay)","dur":30},{"id":"sl006","n":6,"title":"Same rude customer. Two very different shifts.","hook":["SAME RUDE CUSTOMER.","TWO VERY DIFFERENT SHIFTS."],"top":"SNAPPED BACK","bottom":"STAYED CALM","theme":"work","kind":"in-the-moment","part":null,"credit":"Music: Dreamy Japanese Lofi Anime by Yulius2Tudio (Pixabay)","dur":29},{"id":"sl007","n":7,"title":"Same Saturday invite. Two very different 80s.","hook":["SAME SATURDAY INVITE.","TWO VERY DIFFERENT 80s."],"top":"SLEPT IN","bottom":"WENT WALKING","theme":"health","kind":"age-jump","part":null,"credit":"Music: Italian Music by AtlasAudio (Pixabay)","dur":30},{"id":"sl008","n":8,"title":"Same dropped wallet. Two very different days.","hook":["SAME DROPPED WALLET.","TWO VERY DIFFERENT DAYS."],"top":"KEPT WALKING","bottom":"RAN AFTER HIM","theme":"kindness","kind":"in-the-moment","part":null,"credit":"Music: Motivation by AtlasAudio (Pixabay)","dur":30},{"id":"sl009","n":9,"title":"Same language app. Two very different trips.","hook":["SAME LANGUAGE APP.","TWO VERY DIFFERENT TRIPS."],"top":"QUIT ON DAY 4","bottom":"10 MIN A DAY","theme":"learning","kind":"age-jump","part":null,"credit":"Music: Latin Mexican Spanish Music by STAROSTIN (Pixabay)","dur":30},{"id":"sl010","n":10,"title":"Same spilled cereal. Two very different mornings.","hook":["SAME SPILLED CEREAL.","TWO VERY DIFFERENT MORNINGS."],"top":"SNAPPED AT HER","bottom":"TOOK A BREATH","theme":"parenting","kind":"in-the-moment","part":null,"credit":"Music: Cooking Vlog by The Mountain (Pixabay)","dur":30},{"id":"sl011","n":11,"title":"Same first credit card. Two very different 40s.","hook":["SAME FIRST CREDIT CARD.","TWO VERY DIFFERENT 40s."],"top":"PAID THE MINIMUM","bottom":"PAID IT IN FULL","theme":"money","kind":"age-jump","part":null,"credit":"Music: Finance Background by The Mountain (Pixabay)","dur":30},{"id":"sl012","n":12,"title":"Forgot your best friend's birthday. Two very different nights.","hook":["SAME FORGOTTEN BIRTHDAY.","TWO VERY DIFFERENT NIGHTS."],"top":"SENT A QUICK TEXT","bottom":"SHOWED UP LATE","theme":"friendship","kind":"in-the-moment","part":null,"credit":"Music: Italian - Italian Music by JonasBlakewood (Pixabay)","dur":30},{"id":"sl013","n":13,"title":"Same dream job, far away. Two very different 30s.","hook":["SAME DREAM JOB. FAR AWAY.","TWO VERY DIFFERENT 30s."],"top":"MOVED FOR THE JOB","bottom":"STAYED NEAR DAD","theme":"ambition","kind":"age-jump","part":{"n":1,"of":2},"credit":"Music: Finance Money Trading Investment by MondaMusic (Pixabay)","dur":30},{"id":"sl014","n":14,"title":"Dad called. Chicago called. Two very different 40s.","hook":["PART 2: DAD CALLED.","CHICAGO CALLED."],"top":"MOVED FOR THE JOB","bottom":"STAYED NEAR DAD","theme":"ambition","kind":"age-jump","part":{"n":2,"of":2,"prev":"SL013"},"credit":"Music: Bossa Nova Midnight Club by Alex Morgan (Pixabay)","dur":30},{"id":"sl015","n":15,"title":"Same wrong email to 40 clients. Two very different days.","hook":["SAME WRONG EMAIL.","TWO VERY DIFFERENT DAYS."],"top":"KEPT QUIET","bottom":"OWNED IT","theme":"work","kind":"in-the-moment","part":null,"credit":"Music: Business Promotion by MickeysCat (Pixabay)","dur":30},{"id":"sl016","n":16,"title":"Your friend shares his first song. The chat roasts it.","hook":["SAME GROUP CHAT.","TWO VERY DIFFERENT FRIENDS."],"top":"JOINED THE JOKE","bottom":"BACKED HIM UP","theme":"friendship","kind":"in-the-moment","part":null,"credit":"Music: Dreamy Japanese Lofi Anime by Yulius2Tudio (Pixabay)","dur":30},{"id":"sl017","n":17,"title":"Same $600 raise at 28. Two very different 40s.","hook":["SAME $600 RAISE.","TWO VERY DIFFERENT 40s."],"top":"UPGRADED LIFE","bottom":"SAVED THE RAISE","theme":"money","kind":"age-jump","part":null,"credit":"Music: Motivation by AtlasAudio (Pixabay)","dur":30},{"id":"sl018","n":18,"title":"You miss the bus by 5 seconds. Two very different mornings.","hook":["SAME MISSED BUS.","TWO VERY DIFFERENT MORNINGS."],"top":"FOUGHT IT","bottom":"LET IT GO","theme":"habits","kind":"in-the-moment","part":null,"credit":"Music: Motivation by Paul Yudin (Pixabay)","dur":30},{"id":"sl019","n":19,"title":"Your 6-year-old asks to help cook. Two very different kitchens.","hook":["SAME KID ASKING TO HELP.","TWO VERY DIFFERENT KITCHENS."],"top":"DID IT MYSELF","bottom":"LET HIM HELP","theme":"parenting","kind":"age-jump","part":null,"credit":"Music: French Cafe Music by andriih (Pixabay)","dur":30},{"id":"sl020","n":20,"title":"Your coworker looks upset. Deadline at 4. Two very different afternoons.","hook":["SAME UPSET COWORKER.","TWO VERY DIFFERENT AFTERNOONS."],"top":"KEPT WORKING","bottom":"ASKED IF OK","theme":"kindness","kind":"in-the-moment","part":null,"credit":"Music: Bossa Nova Cocktail Bar by Alex Morgan (Pixabay)","dur":30},{"id":"sl021","n":21,"title":"14 and your friend sends you the math answers. Two very different 20s.","hook":["SAME MATH HOMEWORK.","TWO VERY DIFFERENT 20s."],"top":"COPIED THE ANSWERS","bottom":"STRUGGLED THROUGH","theme":"school","kind":"age-jump","part":null,"credit":"Music: Epic Motivation by NastelBom (Pixabay)","dur":30},{"id":"sl022","n":22,"title":"At 40 the doctor says: walk 30 minutes a day. Two very different 60s.","hook":["SAME DOCTOR'S ADVICE.","TWO VERY DIFFERENT 60s."],"top":"TOO BUSY","bottom":"WALKED DAILY","theme":"health","kind":"age-jump","part":null,"credit":"Music: Finance Money Trading Investment by MondaMusic (Pixabay)","dur":30},{"id":"sl023","n":23,"title":"Friday 9 PM, your boss texts \"Can we talk Monday?\" Two weekends.","hook":["SAME \"CAN WE TALK?\" TEXT.","TWO VERY DIFFERENT WEEKENDS."],"top":"OVERTHOUGHT IT","bottom":"LET IT WAIT","theme":"work","kind":"in-the-moment","part":{"n":1,"of":2},"credit":"Music: Italian Tarantella by Music For Videos (Pixabay)","dur":29},{"id":"sl024","n":24,"title":"Your boss says \"Close the door.\" Same news, two very different Mondays.","hook":["PART 2: \"CLOSE THE DOOR.\"","SAME NEWS. TWO MONDAYS."],"top":"OVERTHOUGHT IT","bottom":"LET IT WAIT","theme":"work","kind":"in-the-moment","part":{"n":2,"of":2,"prev":"SL023"},"credit":"Music: Bossa Nova Midnight Club by Alex Morgan (Pixabay)","dur":29}];
+const FIX = {sl001:'money',sl002:'habits',sl003:'work',sl004:'friendship',sl005:'kindness'};
+FILMS.forEach(f => { if (f.theme === 'life' && FIX[f.id]) f.theme = FIX[f.id]; });
+const LATEST = FILMS.slice().reverse();
+const BGFX = document.querySelector('.bgfx');
+const $ = (s, c = document) => c.querySelector(s), $$ = (s, c = document) => [...c.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sc = s => { s = String(s || '').toLowerCase(); return s.charAt(0).toUpperCase() + s.slice(1); };
+const pad = n => String(n).padStart(2, '0');
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const FINE = matchMedia('(pointer: fine)').matches && !RM;
+const G = typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined';
+const store = { get(k, d) { try { const v = localStorage.getItem('tt:' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem('tt:' + k, JSON.stringify(v)); } catch (e) {} } };
+const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), 2400); };
+if (FINE) document.documentElement.classList.add('fine');
+$$('[data-ig]').forEach(a => a.href = CONFIG.instagram);
+if (CONFIG.links.tip) { const t = $('#tipLink'); t.href = CONFIG.links.tip; t.hidden = false; }
+$$('a[href="#films"] sup').forEach(s => s.textContent = FILMS.length);
+$('#fCount').textContent = FILMS.length;
+$('#stFilms').dataset.count = FILMS.length;
+
+/* ---------- film cards ---------- */
+const card = (f, i) => `<a class="fc" href="#films" data-film="${esc(f.id)}" data-cur="Play" aria-label="Watch Split Life ${f.n}: ${esc(f.title)}">
+  <div class="fc-m"><img src="media/${esc(f.id)}.jpg" alt="" loading="lazy"><video muted loop playsinline preload="none" data-src="media/${esc(f.id)}.mp4"></video>
+  <span class="fc-n">Nº ${pad(f.n)}</span>${f.part ? `<span class="fc-p">Part ${f.part.n}/${f.part.of}</span>` : ''}${voteOf(f.id) ? `<span class="fc-v">You: ${voteOf(f.id)}</span>` : ''}</div>
+  <h3>${esc(f.title)}</h3><p class="fc-l"><span>${esc(sc(f.top))}</span><span>${esc(sc(f.bottom))}</span></p></a>`;
+const voteOf = id => (store.get('votes', {})[id] || '');
+function hoverVideos(root) {
+  if (!FINE) return;
+  $$('.fc', root).forEach(c => {
+    if (c.dataset.hv) return; c.dataset.hv = 1;
+    const v = $('video', c);
+    c.addEventListener('pointerenter', () => { if (!v.src) v.src = v.dataset.src; v.play().then(() => c.classList.add('playing')).catch(() => {}); });
+    c.addEventListener('pointerleave', () => { v.pause(); c.classList.remove('playing'); });
+  });
+}
+
+/* home gallery */
+const HZ = LATEST.slice(0, 8);
+$('#hzTrack').innerHTML = HZ.map(card).join('') + `<div class="hz-end"><h3>${FILMS.length} lives and counting.</h3><p style="color:var(--mute);margin:0">New ones land on Instagram every day.</p><a class="btn" href="#films" data-mag>See them all <span class="ar">→</span></a></div>`;
+$('#hzT').textContent = pad(HZ.length);
+
+/* ---------- films archive ---------- */
+const THEMES = ['all', ...[...new Set(FILMS.map(f => f.theme))].sort()];
+let fTheme = 'all', fKind = 'all', fQ = '';
+$('#chips').innerHTML = THEMES.map(t => `<button data-t="${esc(t)}" class="${t === 'all' ? 'on' : ''}">${t === 'all' ? 'All themes' : esc(sc(t))}</button>`).join('');
+function renderGrid() {
+  const q = fQ.trim().toLowerCase();
+  const list = LATEST.filter(f => (fTheme === 'all' || f.theme === fTheme) && (fKind === 'all' || f.kind === fKind) && (!q || (f.title + ' ' + f.top + ' ' + f.bottom + ' ' + f.theme).toLowerCase().includes(q)));
+  $('#grid').innerHTML = list.length ? list.map(card).join('') : `<p class="empty">No film matches that yet. New lives arrive every day.</p>`;
+  hoverVideos($('#grid'));
+  if (G && !RM) gsap.from('#grid .fc', { y: 40, opacity: 0, duration: .8, ease: 'expo.out', stagger: .04, clearProps: 'all' });
+  if (G) ScrollTrigger.refresh();
+}
+$('#chips').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; fTheme = b.dataset.t; $$('#chips button').forEach(x => x.classList.toggle('on', x === b)); renderGrid(); });
+$('#kindSeg').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; fKind = b.dataset.k; $$('#kindSeg button').forEach(x => x.classList.toggle('on', x === b)); renderGrid(); });
+$('#fSearch').addEventListener('input', e => { fQ = e.target.value; clearTimeout(renderGrid.t); renderGrid.t = setTimeout(renderGrid, 180); });
+renderGrid();
+
+/* ---------- dilemma ---------- */
+const DIL = [
+  { id: 'sl023', q: 'Friday, 9 PM. Your boss texts: “Can we talk Monday?”' },
+  { id: 'sl017', q: 'You get a $600 raise at 28.' },
+  { id: 'sl022', q: 'At 40, the doctor says: walk thirty minutes a day.' },
+  { id: 'sl002', q: 'New phone. It’s 11 PM. Tomorrow starts early.' }
+].map(d => ({ ...d, f: FILMS.find(x => x.id === d.id) })).filter(d => d.f);
+let di = 0;
+function drawDil(anim) {
+  const d = DIL[di]; if (!d) return;
+  $('#dilStep').innerHTML = DIL.map((_, i) => `<i class="${i <= di ? 'on' : ''}"></i>`).join('');
+  $('#dilQ').textContent = d.q; $('#dilA').textContent = sc(d.f.top); $('#dilB').textContent = sc(d.f.bottom);
+  $$('.opt').forEach(o => o.classList.remove('dim', 'pick'));
+  $('#dilRes').innerHTML = '<p>Choose 1 or 2. Your answer stays on this device.</p>';
+  if (anim && G && !RM) gsap.from(['#dilQ', '.opt span'], { yPercent: 40, opacity: 0, duration: .7, ease: 'expo.out', stagger: .06 });
+}
+$$('.opt').forEach(o => o.addEventListener('click', () => {
+  const d = DIL[di], v = o.dataset.opt;
+  $$('.opt').forEach(x => { x.classList.toggle('pick', x === o); x.classList.toggle('dim', x !== o); });
+  const votes = store.get('votes', {}); votes[d.id] = v; store.set('votes', votes);
+  $('#dilRes').innerHTML = `<p>You chose ${v}: ${esc(sc(v === '1' ? d.f.top : d.f.bottom))}. Here is where both roads go.</p><button class="btn" data-film="${esc(d.id)}" data-mag>Watch both lives <span class="ar">→</span></button><button class="btn ghost" id="dilNext">Next dilemma</button>`;
+  if (G && !RM) gsap.from('#dilRes > *', { y: 20, opacity: 0, stagger: .08, duration: .6, ease: 'expo.out' });
+  $('#dilNext').addEventListener('click', () => { di = (di + 1) % DIL.length; drawDil(true); });
+}));
+drawDil(false);
+
+/* ---------- film modal ---------- */
+const fm = $('#fm'), fmV = $('#fmV');
+let fi = 0, lastFocus = null;
+function fillFilm() {
+  const f = LATEST[fi];
+  $('#fmN').textContent = `Split Life Nº ${pad(f.n)}${f.part ? ` · Part ${f.part.n} of ${f.part.of}` : ''} · ${sc(f.theme)}`;
+  $('#fmT').textContent = f.title; $('#fmL1').textContent = sc(f.top); $('#fmL2').textContent = sc(f.bottom);
+  $('#fmC').textContent = (f.credit || '') + (f.credit ? ' · ' : '') + `${f.dur} seconds`;
+  const v = voteOf(f.id); $$('#fmVote button').forEach(b => b.classList.toggle('on', b.dataset.v === v));
+  fmV.src = `media/${f.id}.mp4`; fmV.poster = `media/${f.id}.jpg`;
+  fmV.muted = !store.get('sound', false); $('#fmSnd').textContent = fmV.muted ? 'Sound on' : 'Sound off';
+  fmV.play().catch(() => { fmV.muted = true; $('#fmSnd').textContent = 'Sound on'; fmV.play().catch(() => {}); });
+}
+function openFilm(id) {
+  fi = Math.max(0, LATEST.findIndex(f => f.id === id)); lastFocus = document.activeElement;
+  fm.hidden = false; lenis && lenis.stop(); fillFilm();
+  if (G && !RM) { gsap.fromTo('.fm-bg', { opacity: 0 }, { opacity: 1, duration: .5 }); gsap.fromTo('.fm-v', { clipPath: 'inset(50% 0 50% 0 round 24px)' }, { clipPath: 'inset(0% 0 0% 0 round 24px)', duration: 1, ease: 'expo.inOut' }); gsap.from('.fm-i > *', { y: 24, opacity: 0, stagger: .05, duration: .7, delay: .35, ease: 'expo.out' }); }
+  $('.fm-x').focus();
+}
+function closeFilm() { fmV.pause(); fm.hidden = true; lenis && lenis.start(); lastFocus && lastFocus.focus && lastFocus.focus(); }
+function step(d) { fi = (fi + d + LATEST.length) % LATEST.length; fillFilm(); if (G && !RM) gsap.fromTo('.fm-v', { clipPath: 'inset(50% 0 50% 0 round 24px)' }, { clipPath: 'inset(0% 0 0% 0 round 24px)', duration: .8, ease: 'expo.inOut' }); }
+$('#fmPrev').onclick = () => step(-1); $('#fmNext').onclick = () => step(1);
+$('#fmSnd').onclick = () => { fmV.muted = !fmV.muted; store.set('sound', !fmV.muted); $('#fmSnd').textContent = fmV.muted ? 'Sound on' : 'Sound off'; if (fmV.paused) fmV.play().catch(() => {}); };
+$('#fmVote').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const f = LATEST[fi]; const votes = store.get('votes', {}); votes[f.id] = b.dataset.v; store.set('votes', votes); $$('#fmVote button').forEach(x => x.classList.toggle('on', x === b)); toast(`Saved: you're a ${b.dataset.v}. Tell us on Instagram too.`); });
+$('#fmCopy').onclick = () => { const u = location.href.split('#')[0] + '#films'; (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => toast('Link copied'), () => toast(u)); };
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-film]'); if (t) { e.preventDefault(); openFilm(t.dataset.film); return; }
+  if (e.target.closest('#fm [data-close]')) closeFilm();
+  if (e.target.closest('#mo [data-close]')) closeMo();
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') { if (!fm.hidden) closeFilm(); if (!$('#mo').hidden) closeMo(); if (menuOpen) toggleMenu(false); }
+  if (!fm.hidden && e.key === 'ArrowRight') step(1); if (!fm.hidden && e.key === 'ArrowLeft') step(-1);
+  if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('.phone')) { e.preventDefault(); openFilm(e.target.dataset.film); }
+});
+
+/* ---------- generic modal ---------- */
+const mo = $('#mo');
+function openMo(html) { $('#moBox').innerHTML = `<button class="fm-x" data-close aria-label="Close" style="top:14px;right:14px">✕</button>` + html; mo.hidden = false; lenis && lenis.stop(); if (G && !RM) gsap.from('.mo-box', { y: 40, opacity: 0, duration: .6, ease: 'expo.out' }); bindNl($('#moBox')); }
+function closeMo() { mo.hidden = true; lenis && lenis.start(); }
+const nlForm = (src, label = 'Notify me') => `<form class="nlf" data-nl="${esc(src)}" novalidate><input type="email" name="email" placeholder="Your email" aria-label="Your email" required autocomplete="email"><button class="btn" type="submit">${esc(label)} <span class="ar">→</span></button></form><p class="nl-msg" aria-live="polite" style="margin-top:12px"></p>`;
+function waitlist(title, src) { openMo(`<span class="idx">[ Opening soon ]</span><h3 style="margin-top:14px">${esc(title)}</h3><p>Checkout for this opens very soon. Leave your email and you'll be first in line, before it's announced on Instagram.</p>${nlForm(src)}`); }
+document.addEventListener('click', e => {
+  const n = e.target.closest('[data-news]'); if (n) { openMo(`<span class="idx">[ The Sunday letter ]</span><h3 style="margin-top:14px">One choice. Every Sunday.</h3><p>A weekly dilemma, the life of the week, and first word on new films and club seats. Free, one email a week.</p>${nlForm('hero', 'Subscribe')}`); }
+  const b = e.target.closest('[data-buy]'); if (b) { const url = CONFIG.links[b.dataset.buy]; if (!url) { e.preventDefault(); waitlist(b.dataset.title || 'Almost ready', b.dataset.buy); } }
+  const l = e.target.closest('[data-legal]'); if (l) openMo(LEGAL[l.dataset.legal]);
+  const g = e.target.closest('[data-goto]'); if (g) { const el = document.getElementById(g.dataset.goto); if (el) lenis ? lenis.scrollTo(el, { offset: -90 }) : el.scrollIntoView({ behavior: 'smooth' }); }
+});
+const buyAttrs = (key, title) => CONFIG.links[key] ? `href="${esc(CONFIG.links[key])}" target="_blank" rel="noopener"` : `href="#" data-buy="${esc(key)}" data-title="${esc(title)}"`;
+
+/* ---------- newsletter ---------- */
+async function post(url, data) { if (!url) return false; try { const r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) }); return r.ok; } catch (e) { return false; } }
+const okEmail = v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+function bindNl(root) {
+  $$('form[data-nl]', root).forEach(f => {
+    if (f.dataset.b) return; f.dataset.b = 1;
+    f.addEventListener('submit', async e => {
+      e.preventDefault(); const msg = f.nextElementSibling, em = f.email.value.trim();
+      if (!okEmail(em)) { msg.textContent = 'That email doesn’t look right yet.'; return; }
+      msg.textContent = 'Sending…';
+      const ok = await post(CONFIG.newsletterEndpoint, { email: em, source: f.dataset.nl, page: current });
+      if (ok) { msg.textContent = 'You’re in. Check your inbox to confirm.'; f.reset(); }
+      else { msg.innerHTML = 'Sign-ups open in the next few days. Until then, follow <a href="' + esc(CONFIG.instagram) + '" target="_blank" rel="noopener">@twotommrowsfilms</a>: we’ll announce it there first.'; }
+    });
+  });
+}
+bindNl(document);
+
+/* ---------- club ---------- */
+const TIERS = [
+  { k: 'free', name: 'Letter', who: 'For anyone who wants one good choice a week.', m: 0, y: 0, perks: ['The Sunday letter: a weekly dilemma', 'The life of the week, picked by us', 'First word on drops and club seats'], cta: 'Subscribe free' },
+  { k: 'insider', name: 'Insider', who: 'For people who want the lives first.', m: 4, y: 40, perks: ['Every film 24 hours before Instagram', 'Vote on the dilemmas we animate next', 'Monthly behind-the-scenes: scripts and storyboards', 'A new phone wallpaper every month'], cta: 'Join Insider' },
+  { k: 'patron', name: 'Patron', who: 'For people who want to shape the films.', m: 12, y: 120, hot: true, perks: ['Everything in Insider', 'Your name in the end credits of a film each month', 'Send one dilemma a month: we animate a patron’s pick every month', 'Full-resolution downloads for personal use', 'A live Q&A with the studio each quarter'], cta: 'Become a Patron' },
+  { k: 'founding', name: 'Founding 100', who: 'One payment. Patron for life. Only 100 seats, never reopened.', once: 149, perks: ['Patron perks for life', 'Your name on the Founders wall on this site', 'A numbered digital founder card', 'First pick of every future drop'], cta: 'Claim a seat' }
+];
+let bill = 'm';
+function renderTiers() {
+  $('#tiers').innerHTML = TIERS.map(t => {
+    const key = t.k === 'founding' ? 'founding' : `${t.k}_${bill}`;
+    const price = t.once ?? (bill === 'm' ? t.m : t.y);
+    const per = t.once ? 'once' : t.m === 0 ? 'forever' : bill === 'm' ? '/ month' : '/ year';
+    const btn = t.k === 'free' ? `<button class="btn ${t.hot ? '' : 'ghost'}" data-news>${t.cta}</button>` : `<a class="btn ${t.hot || t.k === 'founding' ? '' : 'ghost'}" ${buyAttrs(key, t.name)}>${t.cta}</a>`;
+    return `<article class="tier ${t.hot ? 'hot' : ''} ${t.k === 'founding' ? 'fnd' : ''}" data-rv>${t.hot ? '<span class="badge">Most loved</span>' : ''}
+      <div><h3>${t.name}</h3><p class="who">${t.who}</p></div>
+      <div class="price"><b data-p="${price}">$${price}</b><span>${per}</span></div>
+      ${t.k === 'founding' ? '<div><div class="seats"><i></i></div><p style="font-size:12px;color:var(--mute);margin:8px 0 0">100 seats in total</p></div>' : ''}
+      <ul>${t.perks.map(p => `<li>${esc(p)}</li>`).join('')}</ul>${btn}</article>`;
+  }).join('');
+}
+renderTiers();
+function moveTg() { const on = $('#billTg button.on'), i = $('#billTg i'); i.style.width = on.offsetWidth + 'px'; i.style.transform = `translateX(${on.offsetLeft - 4}px)`; }
+$('#billTg').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; bill = b.dataset.b; $$('#billTg button').forEach(x => x.classList.toggle('on', x === b)); moveTg();
+  const old = $$('#tiers .price b').map(x => +x.dataset.p); renderTiers();
+  $$('#tiers .price b').forEach((x, i) => { const to = +x.dataset.p; if (G && !RM && old[i] !== to) { const o = { v: old[i] }; gsap.to(o, { v: to, duration: .8, ease: 'expo.out', onUpdate: () => x.textContent = '$' + Math.round(o.v) }); } });
+});
+addEventListener('resize', () => { if (current === 'club') moveTg(); });
+
+/* ---------- studio ---------- */
+const PK = {
+  brands: [
+    { name: 'One Life', price: 650, was: 950, key: 'brand_one', perks: ['One 30-second branded Split Life', 'Your product where it honestly fits one of the two lives', 'Posted on @twotommrowsfilms as a labelled paid partnership', 'Script approval plus one round of notes on the cut', 'Delivered in 7 days'] },
+    { name: 'Three Lives', price: 1600, was: 2400, key: 'brand_series', hot: true, perks: ['Three branded films, one a week', 'A recurring character tied to your brand story', 'Organic usage on your channels for 12 months', 'Covers and captions for every platform', 'Monthly performance recap'] },
+    { name: 'White Label', from: true, price: 2400, key: '', perks: ['A Split Life made only for your channels', '9:16, 1:1 and 16:9 masters', 'Your colours, your characters, your music cue', 'Paid ads usage rights', 'Fixed quote after one call'] }
+  ],
+  people: [
+    { name: 'Your Two Tomorrows', price: 149, key: 'personal', hot: true, perks: ['A personal 30-second film about one choice in your story', 'For birthdays, anniversaries, weddings, retirements', 'The real names and details you send us', 'Delivered in 5 days as an MP4 to share'] },
+    { name: 'The Couple’s Cut', price: 249, key: 'personal', perks: ['The day you met, told both ways', 'Two characters designed after you', 'A 45-second film with a custom ending card', 'Delivered in 7 days'] },
+    { name: 'Ask the crowd', price: 39, key: 'dilemma', ask: true, perks: ['Send us a choice you are stuck on', 'We animate both lives and post the film', 'Our followers vote 1 or 2 for 48 hours', 'You get the verdict and the film'] }
+  ],
+  teams: [
+    { name: 'Team library', price: 990, per: '/ year', key: 'team_library', hot: true, perks: ['Every film licensed for internal use', 'Money, health and wellbeing themes for staff programmes', 'Discussion guides for team sessions', 'New films every month'] },
+    { name: 'Onboarding pack', price: 1900, key: '', perks: ['Three films about the choices new hires face at your company', 'Your culture, your situations', 'Ready for your onboarding deck'] },
+    { name: 'Custom team film', from: true, price: 2900, key: '', perks: ['A film for your all-hands or campaign', 'Scripted with your people team', 'Every format and full internal rights'] }
+  ],
+  schools: [
+    { name: 'Classroom', price: 49, per: '/ year', key: 'class_teacher', perks: ['Every film in HD, ready for class', 'Discussion prompts for each film', 'Themes: money, kindness, health, school, work', 'New films every month'] },
+    { name: 'Whole school', price: 390, per: '/ year', key: 'class_school', hot: true, perks: ['Licence for every teacher in one school', 'Lesson pack for each theme', 'Two films made on topics you choose each year', 'Invoice payment available'] },
+    { name: 'District', from: true, price: 1500, per: '/ year', key: '', perks: ['Licence for many schools', 'Custom films for your programme', 'Quote after one call'] }
+  ]
+};
+let aud = 'brands';
+function renderPk() {
+  $('#pk').innerHTML = PK[aud].map(p => `<article class="pkc ${p.hot ? 'hot' : ''}">
+    <h3>${esc(p.name)}</h3><div class="price"><b>${p.from ? '<span style="font-size:18px;color:var(--mute)">from </span>' : ''}$${p.price.toLocaleString('en-US')}</b><span>${p.per || ''}</span>${p.was ? `<span class="was">$${p.was.toLocaleString('en-US')}</span>` : ''}</div>
+    <ul>${p.perks.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+    ${p.ask ? `<a class="btn ${p.hot ? '' : 'ghost'}" href="#ask">Ask the crowd</a>` : p.key && (CONFIG.links[p.key] || aud === 'people') ? `<a class="btn ${p.hot ? '' : 'ghost'}" ${buyAttrs(p.key, p.name)}>Book ${esc(p.name)}</a>` : `<button class="btn ${p.hot ? '' : 'ghost'}" data-goto="brief">${p.key ? 'Book ' + esc(p.name) : 'Ask for a quote'}</button>`}</article>`).join('');
+  if (G && !RM) gsap.from('#pk .pkc', { y: 40, opacity: 0, stagger: .07, duration: .8, ease: 'expo.out', clearProps: 'all' });
+}
+$('#aud').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; aud = b.dataset.a; $$('#aud button').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-selected', x === b); }); renderPk(); });
+renderPk();
+$('#bform').addEventListener('submit', async e => {
+  e.preventDefault(); const f = e.target, d = Object.fromEntries(new FormData(f)); const err = $('#bErr');
+  if (!d.name.trim() || !okEmail(d.email.trim()) || !d.msg.trim()) { err.textContent = 'Add your name, a valid email and the moment.'; return; }
+  err.textContent = 'Sending…';
+  const ok = await post(CONFIG.briefEndpoint, d);
+  const text = `Split Life brief\nFrom: ${d.name} <${d.email}>\nAs: ${d.type}\nBudget: ${d.budget}\nCompany / occasion: ${d.org || '-'}\n\nThe moment:\n${d.msg}`;
+  const out = $('#bOut'); out.hidden = false; err.textContent = '';
+  if (ok) { out.innerHTML = '<span class="idx">[ Received ]</span><p style="margin:12px 0 0">Thank you. We reply within two working days with a first idea for both lives.</p>'; f.reset(); }
+  else { out.innerHTML = `<span class="idx">[ Your brief ]</span><p style="margin:10px 0 0;color:var(--mute)">Online briefs open shortly. Copy this and send it ${CONFIG.email ? `to <b>${esc(CONFIG.email)}</b> or ` : ''}as a DM to @twotommrowsfilms. We answer every one.</p><pre></pre><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" type="button" id="bCopy">Copy brief</button><a class="btn ghost" href="${esc(CONFIG.instagram)}" target="_blank" rel="noopener">Open Instagram ↗</a></div>`;
+    $('pre', out).textContent = text; $('#bCopy').onclick = () => (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(() => toast('Brief copied'), () => toast('Select the text to copy it')); }
+  if (G && !RM) gsap.from(out, { y: 20, opacity: 0, duration: .6, ease: 'expo.out' });
+});
+
+/* ---------- shop ---------- */
+const ART = {
+  journal: `<svg viewBox="0 0 200 250"><rect x="40" y="20" width="130" height="200" rx="6" fill="#0d1424"/><rect x="34" y="16" width="130" height="200" rx="6" fill="#17253A"/><rect x="34" y="116" width="130" height="100" rx="0" fill="#B85847"/><rect x="34" y="116" width="130" height="100" fill="#B85847"/><path d="M34 210a6 6 0 0 0 6 6h118a6 6 0 0 0 6-6V116H34z" fill="#B85847"/><line x1="34" y1="116" x2="164" y2="116" stroke="#D8BC78" stroke-width="1.5"/><text x="99" y="80" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Inter,Helvetica,Arial" font-weight="600" font-size="16" fill="#F1E9DA">Two</text><text x="99" y="160" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Inter,Helvetica,Arial" font-weight="600" font-size="16" fill="#F1E9DA">Tomorrows</text><text x="99" y="196" text-anchor="middle" font-family="Inter,Arial" font-size="6" letter-spacing="2" fill="#F1E9DA" opacity=".8">DECISION JOURNAL</text><rect x="34" y="16" width="8" height="200" fill="#000" opacity=".2"/></svg>`,
+  wallpapers: `<svg viewBox="0 0 200 250"><g transform="rotate(-8 70 130)"><rect x="30" y="40" width="80" height="160" rx="14" fill="#111"/><rect x="34" y="44" width="72" height="76" rx="10" fill="#17253A"/><rect x="34" y="120" width="72" height="76" rx="10" fill="#D77B4A"/><circle cx="70" cy="80" r="12" fill="#D8BC78" opacity=".8"/></g><g transform="rotate(7 130 130)"><rect x="90" y="40" width="80" height="160" rx="14" fill="#111"/><rect x="94" y="44" width="72" height="76" rx="10" fill="#1f3352"/><rect x="94" y="120" width="72" height="76" rx="10" fill="#B85847"/><text x="130" y="92" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Inter,Helvetica,Arial" font-weight="600" font-size="28" fill="#F1E9DA">1</text><text x="130" y="170" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Inter,Helvetica,Arial" font-weight="600" font-size="28" fill="#F1E9DA">2</text></g></svg>`,
+  print: `<svg viewBox="0 0 200 250"><rect x="30" y="18" width="140" height="210" fill="#e9e1d1"/><rect x="40" y="28" width="120" height="95" fill="#17253A"/><rect x="40" y="123" width="120" height="95" fill="#D77B4A"/><line x1="40" y1="123" x2="160" y2="123" stroke="#D8BC78" stroke-width="1.5"/><text x="100" y="98" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Inter,Helvetica,Arial" font-weight="600" font-size="64" fill="#F1E9DA">1</text><text x="100" y="196" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Inter,Helvetica,Arial" font-weight="600" font-size="64" fill="#F1E9DA">2</text></svg>`,
+  tee: `<svg viewBox="0 0 200 250"><path d="M62 30l-38 22 16 34 18-8v140h84V78l18 8 16-34-38-22c-6 14-20 20-38 20s-32-6-38-20z" fill="#efe7d6"/><path d="M62 30c6 14 20 20 38 20s32-6 38-20" fill="none" stroke="#d7cdb8" stroke-width="3"/><rect x="78" y="88" width="44" height="28" fill="#17253A"/><rect x="78" y="116" width="44" height="28" fill="#D77B4A"/><text x="100" y="109" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Inter,Helvetica,Arial" font-weight="600" font-size="18" fill="#F1E9DA">1</text><text x="100" y="137" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Inter,Helvetica,Arial" font-weight="600" font-size="18" fill="#F1E9DA">2</text><text x="100" y="160" text-anchor="middle" font-family="Inter,Arial" font-size="5.5" letter-spacing="1.5" fill="#17253A">WHICH ONE ARE YOU?</text></svg>`,
+  gift: `<svg viewBox="0 0 250 170"><g transform="rotate(-6 125 85)"><rect x="35" y="25" width="180" height="114" rx="12" fill="#17253A"/><rect x="35" y="82" width="180" height="57" fill="#B85847"/><path d="M35 82h180v45a12 12 0 0 1-12 12H47a12 12 0 0 1-12-12z" fill="#B85847"/><line x1="35" y1="82" x2="215" y2="82" stroke="#D8BC78" stroke-width="1.5"/><text x="52" y="60" font-family="-apple-system,BlinkMacSystemFont,Inter,Helvetica,Arial" font-weight="600" font-size="17" fill="#F1E9DA">Your Two Tomorrows</text><text x="52" y="122" font-family="Inter,Arial" font-size="8" letter-spacing="2" fill="#F1E9DA">A PERSONAL SPLIT LIFE · GIFT</text><circle cx="192" cy="54" r="9" fill="#D8BC78"/></g></svg>`
+};
+const PRODUCTS = [
+  { k: 'journal', name: 'The Decision Journal', price: '$12', tag: 'Digital · PDF', bg: 'linear-gradient(160deg,#1c2c47,#0e1626)', wide: true, d: 'Sixty-four printable pages. Write the moment down, then write both tomorrows: what each life gains, what it costs, and what you choose.' },
+  { k: 'print', name: '“1 or 2” art print', price: 'from $29', tag: 'Museum paper', bg: 'linear-gradient(160deg,#3a2219,#1a1210)', wide: true, d: 'The question that ends every film, printed on heavy matte paper. Two sizes, ships in a tube.' },
+  { k: 'tee', name: '“1 or 2” tee', price: '$34', tag: 'Heavyweight cotton', bg: 'linear-gradient(160deg,#2c3a4d,#141c2a)', d: 'Heavyweight cotton, a small split print over the heart and the question underneath.' },
+  { k: 'wallpapers', name: 'Split Screens', price: '$4', tag: 'Digital · 20 files', bg: 'linear-gradient(160deg,#5c2b1d,#21140f)', d: 'Twenty phone wallpapers built from the films’ sets and colours, one life on top, one below.' },
+  { k: 'gift', name: 'Personal film gift card', price: '$149', tag: 'Gift', bg: 'linear-gradient(160deg,#1f2a3a,#3a2219)', d: 'Give someone a 30-second film about a choice in their own story. They pick the moment.' }
+];
+$('#prods').innerHTML = PRODUCTS.map(p => `<article class="pr ${p.wide ? 'wide' : ''}" data-rv>
+  <div class="pr-m" style="background:${p.bg}">${ART[p.k]}<span class="pr-t">${esc(p.tag)}</span></div>
+  <div class="pr-h"><h3>${esc(p.name)}</h3><b>${esc(p.price)}</b></div><p>${esc(p.d)}</p>
+  <a class="btn ghost" ${buyAttrs(p.k, p.name)}>${CONFIG.links[p.k] ? 'Buy now' : 'Get it first'} <span class="ar">→</span></a></article>`).join('');
+
+
+/* ================= BOOKS: fill in titles, Amazon links and (optional) cover images ================= */
+const BOOKS = [
+  { vol: 'I',   title: '', subtitle: '', blurb: '', amazon: '', cover: '', formats: ['Kindle', 'Paperback'], cg: 'linear-gradient(160deg,#1c2c47 0%,#0c1424 70%)', ca: '#D8BC78', sp: '#0f1a2e', glow: 'rgba(216,188,120,.22)' },
+  { vol: 'II',  title: '', subtitle: '', blurb: '', amazon: '', cover: '', formats: ['Kindle', 'Paperback'], cg: 'linear-gradient(160deg,#B85847 0%,#4a2318 75%)', ca: '#F1BE75', sp: '#3d1d14', glow: 'rgba(241,190,117,.22)' },
+  { vol: 'III', title: '', subtitle: '', blurb: '', amazon: '', cover: '', formats: ['Kindle', 'Paperback'], cg: 'linear-gradient(160deg,#2b3a50 0%,#121a28 70%)', ca: '#9fbbd3', sp: '#141d2c', glow: 'rgba(83,122,154,.28)' }
+];
+/* cover: a path like 'books/vol1.jpg' (2:3 image). amazon: the book's Amazon page URL. */
+const ORD = { I: 'first', II: 'second', III: 'third' };
+const BK = BOOKS.map((b, i) => ({ ...b, i, t: b.title || `NVIDIA, Volume ${b.vol}`, st: b.subtitle || `Book ${i + 1} of our NVIDIA series`, bl: b.blurb || `The ${ORD[b.vol] || ''} book in our three-part series on NVIDIA.`, ph: !b.title }));
+const amz = u => { if (!u) return ''; if (!CONFIG.amazonTag || !/amazon\./.test(u)) return u; try { const x = new URL(u); x.searchParams.set('tag', CONFIG.amazonTag); return x.href; } catch (e) { return u; } };
+const chip = c => `<svg viewBox="0 0 120 70" aria-hidden="true"><g fill="none" stroke="${c}" stroke-width=".8"><rect x="44" y="18" width="32" height="32" rx="3"/><rect x="51" y="25" width="18" height="18" rx="1.5" opacity=".6"/>${[22, 28, 34, 40, 46].map(y => `<path d="M44 ${y}H18l-6 ${y < 34 ? -6 : 6}H0"/><path d="M76 ${y}h26l6 ${y < 34 ? -6 : 6}h12"/>`).join('')}</g></svg>`;
+const bookEl = (b, big) => `<span class="bk" style="--cg:${b.cg};--ca:${b.ca};--sp:${b.sp}"><span class="bk-in"${big ? ' style="--t:36px"' : ''}>
+  <span class="bk-b"></span><span class="bk-p"></span><span class="bk-s"><span>TWO TOMORROWS · VOL. ${esc(b.vol)}</span></span>
+  <span class="bk-f">${b.cover ? `<img src="${esc(b.cover)}" alt="Cover of ${esc(b.t)}">` : `<span class="cv"><small>VOLUME ${esc(b.vol)}</small><span>${chip(b.ca)}</span><span><span class="rule"></span><b style="margin-top:12px">${esc(b.t)}</b><i>${esc(b.st)}</i></span><small style="opacity:.8">TWO TOMORROWS</small></span>`}</span></span></span>`;
+const buyBook = (b, cls = '') => b.amazon ? `<a class="btn ${cls}" href="${esc(amz(b.amazon))}" target="_blank" rel="noopener" data-mag>Buy on Amazon <span class="ar">↗</span></a>` : `<a class="btn ${cls}" href="#" data-buy="book_${b.i}" data-title="${esc(b.t)}" data-mag>Buy on Amazon <span class="ar">↗</span></a>`;
+$('#homeBookRow').innerHTML = BK.map(b => `<a class="it" href="${b.amazon ? esc(amz(b.amazon)) : '#books'}"${b.amazon ? ' target="_blank" rel="noopener"' : ''} data-cur="${b.amazon ? 'Amazon' : 'Open'}">${bookEl(b)}<h3>${esc(b.t)}</h3><span>Vol. ${esc(b.vol)} · ${b.amazon ? 'on Amazon ↗' : 'Read more'}</span></a>`).join('');
+$('#shelf').innerHTML = BK.map(b => `<article class="bp" style="--glow:${b.glow}" id="book-${b.i + 1}">
+  <div class="bp-art">${bookEl(b, true)}</div>
+  <div><span class="idx">[ Volume ${esc(b.vol)} ]</span><h2>${esc(b.t)}</h2><p class="sub">${esc(b.st)}</p><p class="lead">${esc(b.bl)}</p>
+  <div class="meta">${b.formats.map(f => `<span>${esc(f)}</span>`).join('')}<span>Sold on Amazon</span></div>
+  <div class="bp-btns">${buyBook(b)}<button class="btn ghost" data-sample="${b.i}" data-mag>Free sample by email</button></div></div></article>`).join('');
+$('#shelf').id = 'shelf';
+if (BK.some(b => b.ph)) $$('[data-booknote]').forEach(n => { n.hidden = false; n.textContent = 'Titles and covers shown are placeholders until the books’ details are added.'; });
+if (CONFIG.amazonTag) $('#bookDisc').textContent += ' As an Amazon Associate we earn from qualifying purchases.';
+document.addEventListener('click', e => { const s = e.target.closest('[data-sample]'); if (!s) return; const b = BK[+s.dataset.sample]; openMo(`<span class="idx">[ Free sample ]</span><h3 style="margin-top:14px">${esc(b.t)}</h3><p>Leave your email and we'll send you the opening pages, plus the Sunday letter. Unsubscribe in one click.</p>${nlForm('sample-' + b.vol, 'Send the sample')}`); });
+document.addEventListener('click', e => { const h = e.target.closest('a.it[href="#books"]'); if (!h) return; const i = [...h.parentElement.children].indexOf(h); setTimeout(() => { const el = $('#book-' + (i + 1)); if (el) lenis ? lenis.scrollTo(el, { offset: -60 }) : el.scrollIntoView(); }, 1700); });
+
+
+/* ---------- partners: live mock ---------- */
+const MK = { brand: 'Your brand', color: '#2E7DF6', place: 'phone', life: '2' };
+const SWATCH = ['#2E7DF6', '#E5484D', '#12A150', '#7C5CFF', '#F5A524', '#111111', '#F1E9DA'];
+$('#mkSw').innerHTML = SWATCH.map((c, i) => `<button type="button" data-c="${c}" class="${i ? '' : 'on'}" style="background:${c}" aria-label="Colour ${c}"></button>`).join('') + '<input type="color" id="mkCol" value="#2E7DF6" aria-label="Custom colour">';
+const lum = h => { const n = parseInt(h.slice(1), 16), r = (n >> 16) / 255, g = (n >> 8 & 255) / 255, b = (n & 255) / 255; return .2126 * r + .7152 * g + .0722 * b; };
+function drawMock(anim) {
+  const name = (MK.brand || '').trim() || 'Your brand', txt = lum(MK.color) > .6 ? '#0A0E1A' : '#ffffff';
+  $$('#mock .pl').forEach(g => { const on = g.dataset.p === MK.place && (MK.place === 'presented' || MK.life === 'both' || g.dataset.h === MK.life); g.style.display = on ? '' : 'none'; });
+  $$('#mock [data-bc]').forEach(e => e.setAttribute('fill', MK.color)); $$('#mock [data-bcs]').forEach(e => e.setAttribute('stroke', MK.color));
+  $$('#mock [data-bn]').forEach(t => { t.textContent = t.closest('[data-p="presented"]') ? 'with ' + name : name; if (t.hasAttribute('data-bt')) t.setAttribute('fill', txt); t.removeAttribute('textLength'); const max = +t.dataset.max; try { const L = t.getComputedTextLength(); if (L > max) { t.setAttribute('textLength', max); t.setAttribute('lengthAdjust', 'spacingAndGlyphs'); } } catch (e) {} });
+  $('#mkBand').textContent = MK.place === 'presented' ? 'PRESENTED BY ' + name.toUpperCase() : 'SPLIT LIFE · ONE CHOICE · TWO LIVES';
+  $('#mkBand').setAttribute('fill', MK.place === 'presented' ? '#D8BC78' : 'rgba(241,233,218,.7)');
+  if (anim && G && !RM) gsap.fromTo($$('#mock .pl').filter(g => g.style.display !== 'none'), { scale: .5, opacity: 0 }, { scale: 1, opacity: 1, duration: .7, ease: 'back.out(2)', transformOrigin: '50% 50%', stagger: .08 });
+}
+$('#mkName').addEventListener('input', e => { MK.brand = e.target.value; drawMock(false); });
+$('#mkSw').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; MK.color = b.dataset.c; $('#mkCol').value = b.dataset.c; $$('#mkSw button').forEach(x => x.classList.toggle('on', x === b)); drawMock(false); });
+$('#mkSw').addEventListener('input', e => { if (e.target.id !== 'mkCol') return; MK.color = e.target.value; $$('#mkSw button').forEach(x => x.classList.remove('on')); drawMock(false); });
+[['#mkPlace', 'place'], ['#mkLife', 'life']].forEach(([sel, k]) => $(sel).addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; MK[k] = b.dataset.v; $$(sel + ' button').forEach(x => x.classList.toggle('on', x === b)); drawMock(true); }));
+
+/* plans */
+const PLANS = [
+  { name: 'Presented by', price: 490, per: '/ week', key: 'presented_week', hot: true, perks: ['“Presented by” your brand on the end card of every film for 7 days', '35 films a week from 14 December', 'A mention in every caption that week', 'Your link in our bio for the week'] },
+  { name: 'Cameo', price: 250, per: '/ film', key: 'cameo', perks: ['Your product or logo appears in one life of a film', 'Placed where it fits the story', 'Posted as a labelled paid partnership', 'A copy for your own organic posts'] },
+  { name: 'Story beat', price: 650, per: '/ film', key: 'brand_one', perks: ['Your product drives a moment in one of the two lives', 'Script written with you, approved before animation', 'One round of notes on the cut', 'Delivered in 7 days'] },
+  { name: 'Series sponsor', price: 1500, per: '/ month', key: 'series_month', perks: ['“Presented by” on every film for a whole month', 'Plus one story-beat film', 'A monthly performance recap', 'First refusal on the next month'] }
+];
+$('#plans').innerHTML = PLANS.map(p => `<article class="tier ${p.hot ? 'hot' : ''}" data-rv>${p.hot ? '<span class="badge">Best reach</span>' : ''}<div><h3>${esc(p.name)}</h3></div><div class="price"><b>$${p.price.toLocaleString('en-US')}</b><span>${p.per}</span></div><ul>${p.perks.map(x => `<li>${esc(x)}</li>`).join('')}</ul>${CONFIG.links[p.key] ? `<a class="btn ${p.hot ? '' : 'ghost'}" ${buyAttrs(p.key, p.name)}>Book ${esc(p.name)}</a>` : `<button class="btn ${p.hot ? '' : 'ghost'}" data-plbrief data-plan="${esc(p.name)}">Book ${esc(p.name)}</button>`}</article>`).join('');
+
+/* weeks + estimator */
+const etParts = d => Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23' }).formatToParts(d).filter(x => x.type !== 'literal').map(x => [x.type, +x.value]));
+const now0 = etParts(new Date()); const today = new Date(Date.UTC(now0.year, now0.month - 1, now0.day));
+const firstMon = new Date(today); firstMon.setUTCDate(today.getUTCDate() + ((8 - today.getUTCDay()) % 7 || 7));
+const WEEKS = Array.from({ length: 8 }, (_, i) => { const d = new Date(firstMon); d.setUTCDate(firstMon.getUTCDate() + i * 7); return d; });
+const fmtD = d => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+let selW = new Set([0]);
+$('#weeks').innerHTML = WEEKS.map((d, i) => `<button type="button" data-w="${i}" class="${i ? '' : 'on'}"><b>${fmtD(d)}</b>Open</button>`).join('');
+function est() {
+  const w = selW.size, films = w * 35, avg = +$('#eAvg').value, plays = films * avg, total = w * 490;
+  $('#eAvgL').textContent = avg.toLocaleString('en-US'); $('#eFilms').textContent = films.toLocaleString('en-US');
+  $('#ePlays').textContent = plays >= 1e6 ? (plays / 1e6).toFixed(1) + 'M' : plays >= 1e4 ? Math.round(plays / 1000) + 'K' : plays.toLocaleString('en-US');
+  $('#eCpm').textContent = plays ? '$' + (total / plays * 1000).toFixed(2) : '$0'; $('#eTotal').textContent = '$' + total.toLocaleString('en-US');
+}
+$('#weeks').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const i = +b.dataset.w; selW.has(i) ? selW.delete(i) : selW.add(i); b.classList.toggle('on', selW.has(i)); est(); });
+$('#eAvg').addEventListener('input', est); est(); drawMock(false);
+
+/* partners → studio brief */
+let prefill = null;
+document.addEventListener('click', e => {
+  if (e.target.closest('[data-close-film]')) { closeFilm(); }
+  const b = e.target.closest('[data-plbrief]'); if (!b) return;
+  const placeName = { phone: 'on the phone', poster: 'in the scene', product: 'as the product', presented: '“Presented by” end card' }[MK.place];
+  const weeks = [...selW].sort((a, c) => a - c).map(i => 'week of ' + fmtD(WEEKS[i])).join(', ');
+  const plan = b.dataset.plan ? `Plan: ${b.dataset.plan}.\n` : '';
+  prefill = { org: (MK.brand || '').trim() === 'Your brand' ? '' : MK.brand.trim(), msg: plan + `Brand placement: ${placeName}${MK.place === 'presented' ? '' : `, life ${MK.life === 'both' ? '1 and 2' : MK.life}`}. Brand colour ${MK.color}.\nWeeks I'm interested in: ${weeks || 'to discuss'}.\nAbout our product: ` };
+  location.hash = 'studio';
+});
+
+
+/* ---------- pay per view ---------- */
+const PPV_RATE = 12, MS = [10000, 25000, 50000, 100000, 250000];
+let msi = 2;
+$('#ms').innerHTML = MS.slice(0, 4).map((v, i) => `<button type="button" data-i="${i}" class="${i === msi ? 'on' : ''}"><b>${v / 1000}K</b><span>views · $${(v / 1000 * PPV_RATE).toLocaleString('en-US')}</span></button>`).join('');
+function ppv() {
+  const v = MS[msi], avg = +$('#eAvg').value, films = Math.ceil(v / avg);
+  $('#pCost').textContent = '$' + (v / 1000 * PPV_RATE).toLocaleString('en-US'); $('#pFilms').textContent = films.toLocaleString('en-US'); $('#pDays').textContent = Math.max(1, Math.ceil(films / 7));
+}
+$('#ms').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; msi = +b.dataset.i; $$('#ms button').forEach(x => x.classList.toggle('on', x === b)); ppv(); });
+$('#eAvg').addEventListener('input', ppv); ppv();
+const LAD = [['Now', 'Founding, under 1K followers', 12, true], ['1K', 'followers', 15], ['10K', 'followers', 18], ['50K', 'followers', 22], ['100K', 'followers', 25]];
+$('#lad').innerHTML = LAD.map(([m, t, r, now]) => `<div class="${now ? 'now' : ''}">${now ? '<span class="tag">We are here</span>' : ''}<i style="height:${r * 7}px"></i><b>$${r}</b><span>per 1,000 views<br>${esc(m)} · ${esc(t)}</span></div>`).join('');
+
+/* ---------- ask the crowd ---------- */
+const ASKT = [
+  { k: 'free', name: 'Free', price: 0, per: 'weekly pick', perks: ['Enter the weekly pool', 'No guarantee we pick it'] },
+  { k: 'guaranteed', name: 'Guaranteed', price: 39, per: 'once', hot: true, perks: ['Animated within 7 days', 'Posted and voted on', 'Verdict and film sent to you'] },
+  { k: 'express', name: 'Express', price: 79, per: 'once', perks: ['Animated within 48 hours', 'Pinned in our stories while voting runs', 'Vote count with the verdict'] }
+];
+$('#askTiers').innerHTML = ASKT.map(t => `<button type="button" class="tier ${t.hot ? 'hot' : ''}" data-ak="${t.k}" style="text-align:left;gap:12px;padding:22px"><h3 style="font-size:22px">${t.name}</h3><div class="price"><b style="font-size:40px">$${t.price}</b><span>${t.per}</span></div><ul style="font-size:13.5px">${t.perks.map(p => `<li>${esc(p)}</li>`).join('')}</ul></button>`).join('');
+$('#askTiers').addEventListener('click', e => { const b = e.target.closest('[data-ak]'); if (!b) return; $('#aform').plan.value = b.dataset.ak; $$('#askTiers .tier').forEach(x => x.classList.toggle('hot', x === b)); });
+$('#aform').plan.addEventListener('change', e => $$('#askTiers .tier').forEach(x => x.classList.toggle('hot', x.dataset.ak === e.target.value)));
+const aPrev = () => { const f = $('#aform'); $('#aQ').textContent = f.q.value.trim() || 'Should I move abroad for the job?'; $('#aA').textContent = f.a.value.trim() || 'Take the job abroad'; $('#aB').textContent = f.b.value.trim() || 'Stay near family'; $('#aWho').textContent = f.who.value.trim() || 'Anonymous'; };
+$('#aform').addEventListener('input', aPrev);
+let aT = 0; setInterval(() => { if (current !== 'ask') return; aT += 1; const p = 50 + 18 * Math.sin(aT / 3); $('#aB1').style.width = p + '%'; $('#aB2').style.width = (100 - p) + '%'; }, 700);
+$('#aform').addEventListener('submit', async e => {
+  e.preventDefault(); const f = e.target, d = Object.fromEntries(new FormData(f)), err = $('#aErr');
+  if (!d.q.trim() || !d.a.trim() || !d.b.trim() || !okEmail(d.email.trim())) { err.textContent = 'Add the dilemma, both options and a valid email.'; return; }
+  const payKey = d.plan === 'express' ? 'dilemma_express' : d.plan === 'guaranteed' ? 'dilemma' : '';
+  err.textContent = 'Sending…'; const ok = await post(CONFIG.briefEndpoint, { kind: 'ask-the-crowd', ...d });
+  const text = `Ask the crowd (${d.plan})\nDilemma: ${d.q}\n1: ${d.a}\n2: ${d.b}\nCredit: ${d.who || 'anonymous'}\nEmail: ${d.email}\n\n${d.more || ''}`;
+  const out = $('#aOut'); out.hidden = false; err.textContent = '';
+  const pay = payKey && CONFIG.links[payKey] ? `<a class="btn" href="${esc(CONFIG.links[payKey])}" target="_blank" rel="noopener">Pay and confirm ↗</a>` : '';
+  if (ok) { out.innerHTML = `<span class="idx">[ Received ]</span><p style="margin:12px 0 14px">Thank you. ${payKey ? 'Complete payment to lock your slot; ' : ''}we'll email you when your film goes live.</p>${pay}`; f.reset(); aPrev(); }
+  else { out.innerHTML = `<span class="idx">[ Your dilemma ]</span><p style="margin:10px 0 0;color:var(--mute)">Online submissions open shortly. Copy this and send it as a DM to @twotommrowsfilms${CONFIG.email ? ` or to <b>${esc(CONFIG.email)}</b>` : ''}.</p><pre></pre><div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" type="button" id="aCopy">Copy</button><a class="btn ghost" href="${esc(CONFIG.instagram)}" target="_blank" rel="noopener">Open Instagram ↗</a>${pay}</div>`;
+    $('pre', out).textContent = text; $('#aCopy').onclick = () => (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(() => toast('Copied'), () => toast('Select the text to copy it')); }
+});
+
+/* ---------- next drop countdown (New York time) ---------- */
+function nextDrop() {
+  const p = etParts(new Date()); const ymd = p.year * 10000 + p.month * 100 + p.day;
+  const slots = (ymd >= 20261214 ? ['09:00', '12:30', '15:30', '19:30', '21:30'] : ['12:30', '15:30', '19:30']).map(s => s.split(':').map(Number)).map(([h, m]) => h * 3600 + m * 60);
+  const nowS = p.hour * 3600 + p.minute * 60 + p.second; const nx = slots.find(s => s > nowS);
+  const tomorrowFirst = (ymd + 1 >= 20261214 ? 9 * 3600 : 12.5 * 3600);
+  const left = nx !== undefined ? nx - nowS : 86400 - nowS + tomorrowFirst;
+  const t = `${pad(Math.floor(left / 3600))}:${pad(Math.floor(left % 3600 / 60))}:${pad(left % 60)}`;
+  $$('.dropT').forEach(x => x.textContent = t);
+}
+nextDrop(); setInterval(nextDrop, 1000);
+
+/* ---------- home teaser cycling ---------- */
+const TB = [['Your brand', '#2E7DF6'], ['Your app', '#7C5CFF'], ['Your bank', '#12A150'], ['Your café', '#F5A524'], ['Your store', '#E5484D']]; let tbi = 0;
+setInterval(() => { if (current !== 'home') return; tbi = (tbi + 1) % TB.length; const [n, c] = TB[tbi];
+  if (G && !RM) gsap.to('#btB', { yPercent: -60, opacity: 0, duration: .3, onComplete: () => { $('#btB').textContent = n; $('#btI').style.background = c; gsap.fromTo('#btB', { yPercent: 60, opacity: 0 }, { yPercent: 0, opacity: 1, duration: .45, ease: 'expo.out' }); } });
+  else { $('#btB').textContent = n; $('#btI').style.background = c; } }, 2200);
+
+/* hero phone tilt */
+$('.hero').addEventListener('pointermove', e => { if (!FINE || !G) return; const dx = e.clientX / innerWidth - .5, dy = e.clientY / innerHeight - .5; gsap.to('.phone-in', { rotateY: dx * 14, rotateX: -dy * 10, transformPerspective: 900, duration: 1, ease: 'expo.out' }); });
+$('.hero').addEventListener('pointerleave', () => G && gsap.to('.phone-in', { rotateY: 0, rotateX: 0, duration: 1.2, ease: 'expo.out' }));
+
+/* ---------- FAQ + legal ---------- */
+const FAQ = {
+  ask: [['Who votes?', 'Our Instagram followers and anyone who watches the film. Each person counts once; we tally 1s and 2s in the comments after 48 hours.'], ['Will people know it is me?', 'Only if you want credit. Otherwise we change names, ages and details so nobody can recognise you.'], ['What if the crowd picks the option I don’t want?', 'Then you’ve learned something too. The film shows the gifts and costs of both lives, and the decision stays yours.'], ['What does the free plan get me?', 'Your dilemma enters the weekly pool. We pick some each week; paid plans are guaranteed.']],
+  partners: [['How does pay per view work?', 'You choose a view goal. Your “Presented by” end card runs on every new film until Instagram Insights counts those views across them. We bill at 10K, 25K, 50K and 100K views with the screenshots attached, and stop when your goal is reached.'], ['How is my brand shown?', 'In one of four ways: on a character’s phone, in the scene, as the product itself, or as “Presented by” on the end card. The story is written so your brand fits one of the two lives naturally.'], ['Will viewers know it is an ad?', 'Yes. Every brand film is posted with Instagram’s paid partnership label. Being honest is what keeps people watching.'], ['Do I approve the film?', 'You approve the script before animation starts and get one round of notes on the cut.'], ['Can I use the film on my own channels?', 'Cameo and story-beat films include a file for your own organic posts. Paid-ads rights come with White Label from the Studio page.'], ['How do I pay?', 'After we agree the brief, you get a payment link or an invoice. Weeks are held for 48 hours after you request them.']],
+  books: [['Where can I buy the books?', 'On Amazon. Each Buy button opens the book’s Amazon page, where you can choose the format and your country’s store.'], ['Are the books official NVIDIA publications?', 'No. They are independent books written and published by Two Tomorrows Films, not affiliated with or endorsed by NVIDIA.'], ['Is this investment advice?', 'No. The books tell the story of a company and its decisions. Nothing in them, or in our films, is financial advice.'], ['Which book should I start with?', 'Volume I. Each book stands on its own, but the series reads best in order.']],
+  club: [['What exactly do members get each week?', 'Insiders get each new film a day before Instagram, plus a vote on upcoming dilemmas. Patrons also get end-credit names, a monthly dilemma pick and downloads. Everything arrives by email and through a members-only Instagram list.'], ['Can I cancel?', 'Yes, any time, from the receipt email of the payment provider. You keep your perks until the end of the period you paid for.'], ['Is the Sunday letter really free?', 'Yes. One email a week, unsubscribe in one click.'], ['What happens when the Founding 100 seats are gone?', 'They close for good. Founders keep Patron perks for life.']],
+  studio: [['Will a brand film feel like an ad?', 'No. Your product appears where it honestly fits one of the two lives, and both lives keep their gifts and costs. Every paid partnership is labelled as one on Instagram.'], ['Who owns the film?', 'You receive the usage rights listed in your package, in writing. We keep the right to show the film in our portfolio unless we agree otherwise.'], ['How fast can you deliver?', 'Personal films in about 5 days, brand films in about 7 days after script approval. Rush delivery is possible; ask in the brief.'], ['Can the film be in another language?', 'Yes. Speech bubbles and on-screen text can be written in the language you need.']],
+  about: [['Who makes the films?', 'A small independent studio, Two Tomorrows Films. Stories, animation and editing are made in-house; music comes from the Pixabay library and is credited on every film.'], ['How often are new films released?', 'Every day on Instagram, and from 14 December 2026, five new lives a day.'], ['Can I suggest a dilemma?', 'Yes. Send it as a DM on Instagram. Patrons get one guaranteed pick each month.'], ['Can I use a film in my class or my talk?', 'For personal sharing, link to it. For teaching or presentations, the classroom licence covers you.']]
+};
+$$('[data-faq]').forEach(el => { el.innerHTML = FAQ[el.dataset.faq].map(([q, a], i) => `<div class="qa"><button aria-expanded="false" aria-controls="qa-${el.dataset.faq}-${i}">${esc(q)}<i>[ + ]</i></button><div class="ans" id="qa-${el.dataset.faq}-${i}"><div><p>${esc(a)}</p></div></div></div>`).join(''); });
+document.addEventListener('click', e => { const b = e.target.closest('.qa > button'); if (!b) return; const q = b.parentElement, open = !q.classList.contains('open'); q.classList.toggle('open', open); b.setAttribute('aria-expanded', open); $('i', b).textContent = open ? '[ − ]' : '[ + ]'; setTimeout(() => G && ScrollTrigger.refresh(), 520); });
+const LEGAL = {
+  privacy: `<span class="idx">[ Privacy ]</span><h3 style="margin-top:14px">Privacy</h3><p>We collect your email address only when you subscribe or send a brief, and use it only to send what you asked for. Emails are stored by our email provider and never sold. Payments are handled by our payment provider; we never see your card details.</p><p>Your 1 or 2 answers and sound preference are saved in your own browser so the site remembers them. We do not use advertising trackers.</p><p>To have your data removed, message @twotommrowsfilms on Instagram.</p>`,
+  terms: `<span class="idx">[ Terms ]</span><h3 style="margin-top:14px">Terms</h3><p>All films, characters and artwork on this site are original works of Two Tomorrows Films. You may share links freely; please don't re-upload the films. Music in the films is used under the Pixabay Content License and credited on each film.</p><p>Memberships renew until cancelled and can be cancelled at any time. Digital products are delivered by email right after purchase. Commissioned films are covered by the written terms sent with your quote.</p>`
+};
+
+/* ---------- menu ---------- */
+let menuOpen = false;
+function toggleMenu(o) { menuOpen = o ?? !menuOpen; $('#menu').classList.toggle('open', menuOpen); $('#menu').setAttribute('aria-hidden', !menuOpen); $('#burger').setAttribute('aria-expanded', menuOpen); menuOpen ? lenis && lenis.stop() : lenis && lenis.start(); }
+$('#burger').onclick = () => toggleMenu();
+$$('#menu a').forEach(a => a.addEventListener('click', () => toggleMenu(false)));
+
+/* ---------- smooth scroll ---------- */
+let lenis = null;
+if (G) gsap.registerPlugin(ScrollTrigger);
+if (G && !RM && typeof Lenis !== 'undefined') {
+  lenis = new Lenis({ lerp: .085, wheelMultiplier: 1 });
+  lenis.on('scroll', ScrollTrigger.update);
+  gsap.ticker.add(t => lenis.raf(t * 1000)); gsap.ticker.lagSmoothing(0);
+}
+/* nav hide on scroll down */
+let lastY = 0;
+const onScroll = () => { const y = scrollY; $('#prog').style.transform = `scaleX(${Math.min(1, y / Math.max(1, document.documentElement.scrollHeight - innerHeight))})`; $('#nav').classList.toggle('solid', y > 40); $('#nav').classList.toggle('hide', y > 300 && y > lastY && !menuOpen); lastY = y; };
+addEventListener('scroll', onScroll, { passive: true });
+
+/* ---------- cursor + magnetic ---------- */
+if (FINE) {
+  const c = $('.cur'), d = $('.cur-dot'), t = $('.cur-t'); let mx = innerWidth / 2, my = innerHeight / 2, x = mx, y = my;
+  addEventListener('pointermove', e => {
+    mx = e.clientX; my = e.clientY; d.style.transform = `translate(${mx}px,${my}px)`;
+    const h = e.target.closest && e.target.closest('[data-cur]'); const lbl = h ? h.dataset.cur : (my < innerHeight / 2 ? '1' : '2');
+    if (t.textContent !== lbl) t.textContent = lbl; c.classList.toggle('big', !!h && lbl !== '1' && lbl !== '2'); c.classList.toggle('two', !h ? my >= innerHeight / 2 : lbl === '2');
+  });
+  (function loop() { x += (mx - x) * .16; y += (my - y) * .16; c.style.transform = `translate(${x}px,${y}px)`; requestAnimationFrame(loop); })();
+  document.addEventListener('pointerover', e => { const m = e.target.closest && e.target.closest('[data-mag]'); if (!m || m.dataset.mb || !G) return; m.dataset.mb = 1;
+    m.addEventListener('pointermove', ev => { const r = m.getBoundingClientRect(); gsap.to(m, { x: (ev.clientX - r.left - r.width / 2) * .25, y: (ev.clientY - r.top - r.height / 2) * .35, duration: .6, ease: 'power3.out' }); });
+    m.addEventListener('pointerleave', () => gsap.to(m, { x: 0, y: 0, duration: .9, ease: 'elastic.out(1,.4)' })); });
+}
+/* footer wordmark split */
+$('footer').addEventListener('pointermove', e => { if (RM || !G) return; const k = (e.clientX / innerWidth - .5) * 60; gsap.to('.wm .wt', { x: k, duration: 1, ease: 'expo.out' }); gsap.to('.wm .wb', { x: -k, duration: 1, ease: 'expo.out' }); });
+
+/* ---------- motion helpers ---------- */
+function splitWords(el) {
+  if (!el.dataset.sp) { el.dataset.sp = 1;
+    const walk = n => [...n.childNodes].forEach(c => {
+      if (c.nodeType === 3) { const fr = document.createDocumentFragment(); c.textContent.split(/(\s+)/).forEach(tk => { if (!tk) return; if (/^\s+$/.test(tk)) { fr.appendChild(document.createTextNode(tk)); return; } const w = document.createElement('span'); w.className = 'w'; const i = document.createElement('span'); i.className = 'wi'; i.textContent = tk; w.appendChild(i); fr.appendChild(w); }); c.replaceWith(fr); }
+      else if (c.nodeType === 1 && c.tagName !== 'BR') walk(c);
+    }); walk(el); }
+  return $$('.wi', el);
+}
+let firstRun = true, preDone;
+const preP = new Promise(r => preDone = r);
+function common(p) {
+  $$('[data-split]', p).forEach(h => gsap.from(splitWords(h), { yPercent: 110, duration: 1.1, ease: 'expo.out', stagger: .05, scrollTrigger: { trigger: h, start: 'top 88%' } }));
+  $$('[data-scrub]', p).forEach(t => gsap.fromTo(splitWords(t), { opacity: .13 }, { opacity: 1, stagger: .05, ease: 'none', scrollTrigger: { trigger: t, start: 'top 82%', end: 'bottom 50%', scrub: true } }));
+  $$('[data-rv]', p).forEach(el => gsap.from(el, { y: 50, opacity: 0, duration: 1.1, ease: 'expo.out', scrollTrigger: { trigger: el, start: 'top 90%' } }));
+  $$('[data-count]', p).forEach(el => { const o = { v: 0 }; gsap.to(o, { v: +el.dataset.count, duration: 1.8, ease: 'expo.out', scrollTrigger: { trigger: el, start: 'top 90%' }, onUpdate: () => el.textContent = Math.round(o.v) }); });
+  $$('.fc-m, .pr-m', p).forEach(el => gsap.fromTo(el, { clipPath: 'inset(50% 0 50% 0 round 20px)' }, { clipPath: 'inset(0% 0 0% 0 round 20px)', duration: 1.3, ease: 'expo.inOut', scrollTrigger: { trigger: el, start: 'top 92%' } }));
+}
+const SHARED = () => { // newsletter + footer live outside pages
+  const nl = $('#newsletter h2'); gsap.from(splitWords(nl), { yPercent: 110, duration: 1.1, ease: 'expo.out', stagger: .06, scrollTrigger: { trigger: nl, start: 'top 85%' } });
+  gsap.fromTo('.wm span', { yPercent: 60, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 1.4, ease: 'expo.out', scrollTrigger: { trigger: '.wm', start: 'top 95%' } });
+};
+const INIT = {
+  home(p) {
+    const big = innerWidth > 800;
+    const intro = () => {
+      const tl = gsap.timeline();
+      tl.from(splitWords($('.h-title', p)), { yPercent: 115, duration: 1.4, ease: 'expo.out', stagger: .08 })
+        .from('.horizon', { scaleX: 0, duration: 1.6, ease: 'expo.inOut' }, 0)
+        .from('.phone-in', { yPercent: 18, opacity: 0, scale: .9, duration: 1.6, ease: 'expo.out' }, .2)
+        .from('[data-hi]', { opacity: 0, y: 18, stagger: .07, duration: 1, ease: 'power3.out' }, .6);
+    };
+    firstRun ? preP.then(intro) : intro();
+    if (big) {
+      gsap.timeline({ scrollTrigger: { trigger: '.hero', start: 'top top', end: '+=120%', scrub: 1, pin: true } })
+        .to('.ln1', { xPercent: -14, yPercent: -60, opacity: 0, ease: 'power2.in' }, 0)
+        .to('.ln2', { xPercent: 14, yPercent: 60, opacity: 0, ease: 'power2.in' }, 0)
+        .to('.phone', { scale: 1.35, ease: 'power1.inOut' }, 0)
+        .to('.hero-meta, .scrollcue, .hz-lbl', { opacity: 0, y: -20 }, 0)
+        .to('.hero-bg', { opacity: .35 }, 0)
+        .to('.hero-cap', { opacity: 1, y: -10 }, .45);
+    } else {
+      gsap.to('.phone', { yPercent: -12, scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+    }
+    gsap.from('#homeBookRow .it', { y: 80, opacity: 0, rotateY: -30, duration: 1.4, ease: 'expo.out', stagger: .12, scrollTrigger: { trigger: '#homeBooks', start: 'top 80%' } });
+    const mq = gsap.to('.mq-in', { xPercent: -50, duration: 22, ease: 'none', repeat: -1 });
+    ScrollTrigger.create({ trigger: '.mq', start: 'top bottom', end: 'bottom top', onUpdate: s => { const v = s.getVelocity() / 250; gsap.to(mq, { timeScale: (s.direction) * Math.min(6, 1 + Math.abs(v)), duration: .3, overwrite: true }); gsap.to(mq, { timeScale: s.direction, duration: 1.2, delay: .3 }); } });
+    const track = $('#hzTrack');
+    if (big) {
+      const dist = () => Math.max(0, track.scrollWidth - innerWidth);
+      gsap.to(track, { x: () => -dist(), ease: 'none', scrollTrigger: { trigger: '#hzSec', start: 'top top', end: () => '+=' + dist(), pin: true, scrub: 1, invalidateOnRefresh: true, onUpdate: s => { $('#hzN').textContent = pad(Math.min(HZ.length, 1 + Math.floor(s.progress * HZ.length))); } } });
+    } else track.addEventListener('scroll', () => { const i = Math.round(track.scrollLeft / (track.scrollWidth - track.clientWidth || 1) * (HZ.length - 1)); $('#hzN').textContent = pad(i + 1); }, { passive: true });
+    [['.dil', '#0A0E1A'], ['.paths', '#0d1222']].forEach(([s, c]) => ScrollTrigger.create({ trigger: s, start: 'top 60%', end: 'bottom 40%', onToggle: st => st.isActive && gsap.to(BGFX, { backgroundColor: c, duration: 1 }) }));
+  },
+  books(p) {
+    $$('.bp', p).forEach(bp => { const bk = $('.bk-in', bp); gsap.fromTo(bk, { rotateY: -48, y: 60 }, { rotateY: -14, y: -20, ease: 'none', scrollTrigger: { trigger: bp, start: 'top bottom', end: 'bottom top', scrub: 1 } }); });
+  },
+  films() {},
+  partners(p) { drawMock(true); gsap.from('#lad i', { scaleY: 0, duration: 1.2, ease: 'expo.out', stagger: .08, scrollTrigger: { trigger: '#lad', start: 'top 85%' } }); },
+  ask() {},
+  club() { moveTg(); $$('.seats i').forEach(i => gsap.to(i, { width: '6%', duration: 1.6, ease: 'expo.out', scrollTrigger: { trigger: i, start: 'top 95%' } })); },
+  studio(p) {
+    $$('.fork path', p).forEach(path => { const L = path.getTotalLength(); gsap.fromTo(path, { strokeDasharray: L, strokeDashoffset: L }, { strokeDashoffset: 0, ease: 'none', scrollTrigger: { trigger: '.proc', start: 'top 70%', end: 'bottom 60%', scrub: true } }); });
+  },
+  shop() {},
+  about(p) {
+    gsap.timeline({ scrollTrigger: { trigger: '#splitDemo', start: 'top 80%', end: 'bottom 20%', scrub: true } }).fromTo('.sd1', { xPercent: 0 }, { xPercent: 30 }, 0).fromTo('.sd2', { xPercent: 30 }, { xPercent: 0 }, 0);
+  }
+};
+const fallback = () => {}; // without GSAP everything is already visible
+
+/* ---------- router with split transition ---------- */
+const ROUTES = ['home', 'books', 'films', 'partners', 'ask', 'club', 'studio', 'shop', 'about'];
+const NAMES = { home: 'Two Tomorrows', books: 'The Library', partners: 'Partners', ask: 'Ask the crowd', films: 'The films', club: 'The Club', studio: 'Studio', shop: 'Shop', about: 'About' };
+let current = null, ctx = null, busy = false, pending = null, sharedCtx = null;
+const route = () => { const h = location.hash.slice(1); return ROUTES.includes(h) ? h : (h === '' ? 'home' : null); };
+function swap(name) {
+  if (ctx) { ctx.revert(); ctx = null; }
+  if (G) gsap.set(BGFX, { backgroundColor: '#0A0E1A' });
+  $$('[data-page]').forEach(pg => pg.hidden = pg.dataset.page !== name);
+  current = name; document.title = name === 'home' ? 'Two Tomorrows — One choice. Two lives.' : `${NAMES[name]} — Two Tomorrows`;
+  $$('.links a').forEach(a => a.classList.toggle('on', a.dataset.r === name));
+  lenis ? lenis.scrollTo(0, { immediate: true, force: true }) : scrollTo(0, 0);
+  const pg = $(`[data-page="${name}"]`);
+  hoverVideos(pg); $('.cur') && $('.cur').classList.remove('big');
+  if (G && !RM) { ctx = gsap.context(() => { common(pg); INIT[name](pg); }, pg); requestAnimationFrame(() => ScrollTrigger.refresh()); }
+  else if (name === 'club') moveTg();
+  if (name === 'partners') requestAnimationFrame(() => drawMock(false));
+  if (name === 'studio' && prefill) { const f = $('#bform'); f.type.value = 'A brand or company'; f.budget.value = '$250 – $1,000'; if (prefill.org) f.org.value = prefill.org; f.msg.value = prefill.msg; prefill = null; setTimeout(() => { const el = $('#brief'); lenis ? lenis.scrollTo(el, { offset: -90 }) : el.scrollIntoView(); }, 900); }
+}
+function go(name) {
+  if (!name || name === current) return;
+  if (busy) { pending = name; return; }
+  if (!G || RM || current === null) { swap(name); return; }
+  busy = true; $('.pt-w span').textContent = NAMES[name];
+  gsap.timeline({ onComplete: () => { busy = false; if (pending) { const p = pending; pending = null; go(p); } } })
+    .set('.pt', { visibility: 'visible' }).set('.pt-top', { transformOrigin: 'top' }).set('.pt-bot', { transformOrigin: 'bottom' })
+    .to(['.pt-top', '.pt-bot'], { scaleY: 1, duration: .75, ease: 'expo.inOut' })
+    .fromTo('.pt-line', { scaleX: 0, transformOrigin: 'left' }, { scaleX: 1, duration: .6, ease: 'expo.out' }, .45)
+    .fromTo('.pt-w span', { yPercent: 110 }, { yPercent: 0, duration: .6, ease: 'expo.out' }, .5)
+    .add(() => swap(name))
+    .to('.pt-w span', { yPercent: -110, duration: .45, ease: 'expo.in' }, '+=.2')
+    .to('.pt-line', { scaleX: 0, transformOrigin: 'right', duration: .45, ease: 'expo.in' }, '<')
+    .to(['.pt-top', '.pt-bot'], { scaleY: 0, duration: .8, ease: 'expo.inOut' }, '<.25')
+    .set('.pt', { visibility: 'hidden' });
+}
+addEventListener('hashchange', () => { const r = route(); if (r) go(r); });
+document.addEventListener('click', e => { const a = e.target.closest('a[href^="#"]'); if (!a || a.dataset.film !== undefined || a.dataset.buy !== undefined) return; const h = a.getAttribute('href').slice(1); if (ROUTES.includes(h)) { e.preventDefault(); if (location.hash.slice(1) !== h && !(h === 'home' && !location.hash)) location.hash = h; else if (h !== current) go(h); else (lenis ? lenis.scrollTo(0) : scrollTo({ top: 0, behavior: 'smooth' })); } });
+
+/* ---------- boot + preloader ---------- */
+swap(route() || 'home');
+if (G && !RM) { sharedCtx = gsap.context(SHARED); }
+const pre = $('.pre');
+const finishPre = () => {
+  if (!G || RM) { pre.remove(); preDone(); firstRun = false; return; }
+  gsap.timeline({ onComplete: () => { pre.remove(); } })
+    .to('.pre-c', { opacity: 0, duration: .4 })
+    .to('.pre-top', { yPercent: -100, duration: 1.1, ease: 'expo.inOut' }, .2)
+    .to('.pre-bot', { yPercent: 100, duration: 1.1, ease: 'expo.inOut' }, .2)
+    .add(() => { preDone(); firstRun = false; }, .55);
+};
+if (G && !RM) {
+  pre.style.animation = 'none';
+  const o = { v: 0 }; let loaded = document.readyState === 'complete';
+  addEventListener('load', () => loaded = true);
+  const tw = gsap.to(o, { v: 100, duration: 1.6, ease: 'power2.inOut', onUpdate: () => { $('.pre-n').textContent = pad(Math.round(o.v)); gsap.set('.pre-l i', { scaleX: o.v / 100 }); } });
+  const t0 = performance.now();
+  (function wait() { if (tw.progress() === 1 && (loaded || performance.now() - t0 > 3500)) finishPre(); else setTimeout(wait, 80); })();
+} else finishPre();
+addEventListener('load', () => G && ScrollTrigger.refresh());
+}
+</script>
+</body>
+</html>
